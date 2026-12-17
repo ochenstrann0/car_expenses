@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1610" height="620" viewBox="0 0 1610 620" role="img" aria-labelledby="title description">
+<title id="title">Контекстная диаграмма · вариант А</title>
+<desc id="description">Автовладелец, администратор и собственный сервис уведомлений обмениваются сведениями с системой учёта расходов. Пунктирные стрелки Flow показывают направления X01–X12.</desc>
+<defs><marker id="flow-arrow" viewBox="0 0 12 10" refX="12" refY="5" markerWidth="12" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 12 5 0 10Z" fill="#304654"/></marker></defs>
+<rect width="1610" height="620" fill="#ffffff"/>
+<path d="M32 69H1578" stroke="#c6d6de"/>
+<text x="32" y="49" font-family="Arial, sans-serif" font-size="31" font-weight="700" text-anchor="start" fill="#152935">Контекстная диаграмма · вариант А</text>
+<text x="1578" y="48" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#152935">ArchiMate · Flow</text>
+<g id="A01" data-type="BusinessActor" data-layer="Business">
+<rect x="32" y="99" width="197" height="441" fill="#fff2bf" stroke="#304654" stroke-width="1.5"/>
+<g transform="translate(196 110)" fill="none" stroke="#152935" stroke-width="1.5"><circle cx="10" cy="4" r="3"/><path d="M10 7v9m-6-5h12m-6 5-5 5m5-5 5 5"/></g>
+<text x="130.5" y="301.5" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#152935">A01</text>
+<text x="130.5" y="328.5" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#152935">Автовладелец</text>
+</g>
+<g id="A02" data-type="BusinessRole" data-layer="Business">
+<rect x="1370" y="353" width="208" height="166" fill="#fff2bf" stroke="#304654" stroke-width="1.5"/>
+<g transform="translate(1545 364)" fill="none" stroke="#152935" stroke-width="1.5"><rect x="1" y="5" width="21" height="12" rx="6"/><path d="M16 5c-2 2-2 10 0 12"/></g>
+<text x="1474" y="405" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#152935">A02</text>
+<text x="1474" y="432" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#152935">Администратор</text>
+<text x="1474" y="458" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#152935">системы</text>
+</g>
+<g id="A03" data-type="ApplicationComponent" data-layer="Application">
+<rect x="1370" y="114" width="208" height="166" fill="#ddf2fb" stroke="#304654" stroke-width="1.5"/>
+<g transform="translate(1545 125)" fill="none" stroke="#152935" stroke-width="1.5"><path d="M5 6V2h15v19H5v-4m0-4v-3"/><path d="M1 6h9v4H1zm0 7h9v4H1z"/></g>
+<text x="1474" y="157" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#152935">A03</text>
+<text x="1474" y="184" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#152935">Собственный</text>
+<text x="1474" y="206" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#152935">сервис</text>
+<text x="1474" y="228" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#152935">уведомлений</text>
+</g>
+<g id="SYS" data-type="ApplicationComponent" data-layer="Application">
+<rect x="660" y="99" width="291" height="441" fill="#bfe8f7" stroke="#304654" stroke-width="2.5"/>
+<g transform="translate(918 110)" fill="none" stroke="#152935" stroke-width="1.5"><path d="M5 6V2h15v19H5v-4m0-4v-3"/><path d="M1 6h9v4H1zm0 7h9v4H1z"/></g>
+<text x="805.5" y="272.5" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#152935">Граница системы</text>
+<text x="805.5" y="299.5" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#152935">Система учёта</text>
+<text x="805.5" y="328.5" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#152935">расходов на личный</text>
+<text x="805.5" y="357.5" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#152935">автомобиль</text>
+</g>
+<g id="X01" data-source="A01" data-target="SYS" data-relationship="Flow">
+<path d="M229 135L660 135" fill="none" stroke="#304654" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#flow-arrow)"/>
+<text x="444.5" y="124" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#152935">X01 · Вход, регистрация и восстановление</text>
+</g>
+<g id="X02" data-source="SYS" data-target="A01" data-relationship="Flow">
+<path d="M660 188L229 188" fill="none" stroke="#304654" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#flow-arrow)"/>
+<text x="444.5" y="177" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#152935">X02 · Статус доступа и подтверждения</text>
+</g>
+<g id="X03" data-source="A01" data-target="SYS" data-relationship="Flow">
+<path d="M229 241L660 241" fill="none" stroke="#304654" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#flow-arrow)"/>
+<text x="444.5" y="230" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#152935">X03 · Карточка, выбор и архив автомобиля</text>
+</g>
+<g id="X04" data-source="SYS" data-target="A01" data-relationship="Flow">
+<path d="M660 294L229 294" fill="none" stroke="#304654" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#flow-arrow)"/>
+<text x="444.5" y="283" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#152935">X04 · Свои автомобили и статус карточки</text>
+</g>
+<g id="X05" data-source="A01" data-target="SYS" data-relationship="Flow">
+<path d="M229 347L660 347" fill="none" stroke="#304654" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#flow-arrow)"/>
+<text x="444.5" y="336" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#152935">X05 · Оплата, правка, фильтры и бюджет</text>
+</g>
+<g id="X06" data-source="SYS" data-target="A01" data-relationship="Flow">
+<path d="M660 400L229 400" fill="none" stroke="#304654" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#flow-arrow)"/>
+<text x="444.5" y="389" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#152935">X06 · Журнал, итог правки и сводки</text>
+</g>
+<g id="X07" data-source="A01" data-target="SYS" data-relationship="Flow">
+<path d="M229 453L660 453" fill="none" stroke="#304654" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#flow-arrow)"/>
+<text x="444.5" y="442" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#152935">X07 · Смета, сроки и завершение события</text>
+</g>
+<g id="X08" data-source="SYS" data-target="A01" data-relationship="Flow">
+<path d="M660 506L229 506" fill="none" stroke="#304654" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#flow-arrow)"/>
+<text x="444.5" y="495" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#152935">X08 · План, напоминания и история работ</text>
+</g>
+<g id="X09" data-source="A02" data-target="SYS" data-relationship="Flow">
+<path d="M1370 415L951 415" fill="none" stroke="#304654" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#flow-arrow)"/>
+<text x="1160.5" y="383" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#152935">X09 · Вход и запрос состояния</text>
+<text x="1160.5" y="404" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#152935">Блокировка или снятие</text>
+</g>
+<g id="X10" data-source="SYS" data-target="A02" data-relationship="Flow">
+<path d="M951 480L1370 480" fill="none" stroke="#304654" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#flow-arrow)"/>
+<text x="1160.5" y="448" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#152935">X10 · Результат входа</text>
+<text x="1160.5" y="469" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#152935">Состояние и итог действия</text>
+</g>
+<g id="X11" data-source="SYS" data-target="A03" data-relationship="Flow">
+<path d="M951 175L1370 175" fill="none" stroke="#304654" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#flow-arrow)"/>
+<text x="1160.5" y="143" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#152935">X11 · Отправка письма</text>
+<text x="1160.5" y="164" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#152935">Доступ или напоминание</text>
+</g>
+<g id="X12" data-source="A03" data-target="SYS" data-relationship="Flow">
+<path d="M1370 240L951 240" fill="none" stroke="#304654" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#flow-arrow)"/>
+<text x="1160.5" y="208" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#152935">X12 · Состояние отправки</text>
+<text x="1160.5" y="229" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#152935">Ошибка при наличии</text>
+</g>
+</svg>
