@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1310" height="840" viewBox="0 0 1310 840" role="img" aria-labelledby="title">
+<title id="title">Требования к качеству системы учёта расходов на автомобиль</title>
+<rect x="0" y="0" width="1310" height="840" rx="0" fill="white"/>
+<g id="Q01">
+<path d="M618 100 H641 M641 44 V156 M641 44 H664 M641 100 H664 M641 156 H664" fill="none" stroke="#52758d" stroke-width="2.5"/>
+<rect x="298" y="75" width="320" height="50" rx="8" fill="#dbeaf6"/>
+<text x="313" y="106.8" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#22578a">Q01</text>
+<text x="370" y="107.14" font-family="Arial, sans-serif" font-weight="700" font-size="21" fill="#163a56">Корректность учёта</text>
+<g id="Q01.1">
+<rect x="664" y="20" width="630" height="48" rx="8" fill="#f1f5f7"/>
+<text x="680" y="50.46" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#14645f">Q01.1</text>
+<text x="754" y="51.14" font-family="Arial, sans-serif" font-weight="400" font-size="21" fill="#122e43">Повтор не добавляет рублей и литров</text>
+</g>
+<g id="Q01.2">
+<rect x="664" y="76" width="630" height="48" rx="8" fill="#f1f5f7"/>
+<text x="680" y="106.46000000000001" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#14645f">Q01.2</text>
+<text x="754" y="107.14" font-family="Arial, sans-serif" font-weight="400" font-size="21" fill="#122e43">Смета, оплата и история согласованы</text>
+</g>
+<g id="Q01.3">
+<rect x="664" y="132" width="630" height="48" rx="8" fill="#f1f5f7"/>
+<text x="680" y="162.46" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#14645f">Q01.3</text>
+<text x="754" y="163.14" font-family="Arial, sans-serif" font-weight="400" font-size="21" fill="#122e43">Итоги сходятся с исходными записями</text>
+</g>
+</g>
+<g id="Q02">
+<path d="M618 256 H641 M641 228 V284 M641 228 H664 M641 284 H664" fill="none" stroke="#52758d" stroke-width="2.5"/>
+<rect x="298" y="231" width="320" height="50" rx="8" fill="#dbeaf6"/>
+<text x="313" y="262.8" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#22578a">Q02</text>
+<text x="370" y="263.14" font-family="Arial, sans-serif" font-weight="700" font-size="21" fill="#163a56">Удобство</text>
+<g id="Q02.1">
+<rect x="664" y="204" width="630" height="48" rx="8" fill="#f1f5f7"/>
+<text x="680" y="234.46" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#14645f">Q02.1</text>
+<text x="754" y="235.14" font-family="Arial, sans-serif" font-weight="400" font-size="21" fill="#122e43">Обычный расход за 60 с у 4 из 5 участников</text>
+</g>
+<g id="Q02.2">
+<rect x="664" y="260" width="630" height="48" rx="8" fill="#f1f5f7"/>
+<text x="680" y="290.46" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#14645f">Q02.2</text>
+<text x="754" y="291.14" font-family="Arial, sans-serif" font-weight="400" font-size="21" fill="#122e43">Смета и ошибки понятны на обоих устройствах</text>
+</g>
+</g>
+<g id="Q03">
+<path d="M618 412 H641 M641 356 V468 M641 356 H664 M641 412 H664 M641 468 H664" fill="none" stroke="#52758d" stroke-width="2.5"/>
+<rect x="298" y="387" width="320" height="50" rx="8" fill="#dbeaf6"/>
+<text x="313" y="418.8" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#22578a">Q03</text>
+<text x="370" y="419.14" font-family="Arial, sans-serif" font-weight="700" font-size="21" fill="#163a56">Безопасность</text>
+<g id="Q03.1">
+<rect x="664" y="332" width="630" height="48" rx="8" fill="#f1f5f7"/>
+<text x="680" y="362.46" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#14645f">Q03.1</text>
+<text x="754" y="363.14" font-family="Arial, sans-serif" font-weight="400" font-size="21" fill="#122e43">Чужие данные закрыты для чтения и правки</text>
+</g>
+<g id="Q03.2">
+<rect x="664" y="388" width="630" height="48" rx="8" fill="#f1f5f7"/>
+<text x="680" y="418.46" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#14645f">Q03.2</text>
+<text x="754" y="419.14" font-family="Arial, sans-serif" font-weight="400" font-size="21" fill="#122e43">Администратор управляет только блокировкой</text>
+</g>
+<g id="Q03.3">
+<rect x="664" y="444" width="630" height="48" rx="8" fill="#f1f5f7"/>
+<text x="680" y="474.46" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#14645f">Q03.3</text>
+<text x="754" y="475.14" font-family="Arial, sans-serif" font-weight="400" font-size="21" fill="#122e43">Подтверждение действует однократно</text>
+</g>
+</g>
+<g id="Q04">
+<path d="M618 568 H641 M641 540 V596 M641 540 H664 M641 596 H664" fill="none" stroke="#52758d" stroke-width="2.5"/>
+<rect x="298" y="543" width="320" height="50" rx="8" fill="#dbeaf6"/>
+<text x="313" y="574.8" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#22578a">Q04</text>
+<text x="370" y="575.14" font-family="Arial, sans-serif" font-weight="700" font-size="21" fill="#163a56">Надёжность</text>
+<g id="Q04.1">
+<rect x="664" y="516" width="630" height="48" rx="8" fill="#f1f5f7"/>
+<text x="680" y="546.46" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#14645f">Q04.1</text>
+<text x="754" y="547.14" font-family="Arial, sans-serif" font-weight="400" font-size="21" fill="#122e43">При аварии RPO ≤ 24 ч и RTO ≤ 2 ч</text>
+</g>
+<g id="Q04.2">
+<rect x="664" y="572" width="630" height="48" rx="8" fill="#f1f5f7"/>
+<text x="680" y="602.46" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#14645f">Q04.2</text>
+<text x="754" y="603.14" font-family="Arial, sans-serif" font-weight="400" font-size="21" fill="#122e43">При сбое почты учёт и подсказки доступны</text>
+</g>
+</g>
+<g id="Q05">
+<path d="M618 668 H641 M641 668 V668 M641 668 H664" fill="none" stroke="#52758d" stroke-width="2.5"/>
+<rect x="298" y="643" width="320" height="50" rx="8" fill="#dbeaf6"/>
+<text x="313" y="674.8" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#22578a">Q05</text>
+<text x="370" y="675.14" font-family="Arial, sans-serif" font-weight="700" font-size="21" fill="#163a56">Производительность</text>
+<g id="Q05.1">
+<rect x="664" y="644" width="630" height="48" rx="8" fill="#f1f5f7"/>
+<text x="680" y="674.46" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#14645f">Q05.1</text>
+<text x="754" y="675.14" font-family="Arial, sans-serif" font-weight="400" font-size="21" fill="#122e43">На пилоте ≥ 95 % ответов за 2 с или быстрее</text>
+</g>
+</g>
+<g id="Q06">
+<path d="M618 768 H641 M641 740 V796 M641 740 H664 M641 796 H664" fill="none" stroke="#52758d" stroke-width="2.5"/>
+<rect x="298" y="743" width="320" height="50" rx="8" fill="#dbeaf6"/>
+<text x="313" y="774.8" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#22578a">Q06</text>
+<text x="370" y="775.14" font-family="Arial, sans-serif" font-weight="700" font-size="21" fill="#163a56">Расширяемость</text>
+<g id="Q06.1">
+<rect x="664" y="716" width="630" height="48" rx="8" fill="#f1f5f7"/>
+<text x="680" y="746.46" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#14645f">Q06.1</text>
+<text x="754" y="747.14" font-family="Arial, sans-serif" font-weight="400" font-size="21" fill="#122e43">Варианты V01–V04 сохраняют итоги MVP</text>
+</g>
+<g id="Q06.2">
+<rect x="664" y="772" width="630" height="48" rx="8" fill="#f1f5f7"/>
+<text x="680" y="802.46" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#14645f">Q06.2</text>
+<text x="754" y="803.14" font-family="Arial, sans-serif" font-weight="400" font-size="21" fill="#122e43">Новый канал не меняет правила учёта</text>
+</g>
+</g>
+<path d="M248 420 H273 M273 100 V768 M273 100 H298 M273 256 H298 M273 412 H298 M273 568 H298 M273 668 H298 M273 768 H298" fill="none" stroke="#52758d" stroke-width="2.5"/>
+<rect x="16" y="344" width="232" height="152" rx="12" fill="#153858"/>
+<text x="33" y="395.16" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="white">Контроль затрат</text>
+<text x="33" y="428.16" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="white">на личный</text>
+<text x="33" y="461.16" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="white">автомобиль</text>
+</svg>
