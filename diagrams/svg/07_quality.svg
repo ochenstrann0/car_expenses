@@ -9,7 +9,7 @@
 <g id="Q01.1">
 <rect x="664" y="20" width="630" height="48" rx="8" fill="#f1f5f7"/>
 <text x="680" y="50.46" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#14645f">Q01.1</text>
-<text x="754" y="51.14" font-family="Arial, sans-serif" font-weight="400" font-size="21" fill="#122e43">Повтор не добавляет рублей и литров</text>
+<text x="754" y="51.14" font-family="Arial, sans-serif" font-weight="400" font-size="21" fill="#122e43">Повтор добавляет 0 записей и 0 движений</text>
 </g>
 <g id="Q01.2">
 <rect x="664" y="76" width="630" height="48" rx="8" fill="#f1f5f7"/>
@@ -30,12 +30,12 @@
 <g id="Q02.1">
 <rect x="664" y="204" width="630" height="48" rx="8" fill="#f1f5f7"/>
 <text x="680" y="234.46" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#14645f">Q02.1</text>
-<text x="754" y="235.14" font-family="Arial, sans-serif" font-weight="400" font-size="21" fill="#122e43">Обычный расход за 60 с у 4 из 5 участников</text>
+<text x="754" y="235.14" font-family="Arial, sans-serif" font-weight="400" font-size="21" fill="#122e43">Расход ≤ 60 с у 4 из 5 на каждом типе устройств</text>
 </g>
 <g id="Q02.2">
 <rect x="664" y="260" width="630" height="48" rx="8" fill="#f1f5f7"/>
 <text x="680" y="290.46" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#14645f">Q02.2</text>
-<text x="754" y="291.14" font-family="Arial, sans-serif" font-weight="400" font-size="21" fill="#122e43">Смета и ошибки понятны на обоих устройствах</text>
+<text x="754" y="291.14" font-family="Arial, sans-serif" font-weight="400" font-size="21" fill="#122e43">Задания без помощи — ≥ 4 из 5 на ПК и смартфоне</text>
 </g>
 </g>
 <g id="Q03">
@@ -51,7 +51,7 @@
 <g id="Q03.2">
 <rect x="664" y="388" width="630" height="48" rx="8" fill="#f1f5f7"/>
 <text x="680" y="418.46" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#14645f">Q03.2</text>
-<text x="754" y="419.14" font-family="Arial, sans-serif" font-weight="400" font-size="21" fill="#122e43">Администратор управляет только блокировкой</text>
+<text x="754" y="419.14" font-family="Arial, sans-serif" font-weight="400" font-size="21" fill="#122e43">Админ блокирует и разблокирует, финансы закрыты</text>
 </g>
 <g id="Q03.3">
 <rect x="664" y="444" width="630" height="48" rx="8" fill="#f1f5f7"/>
@@ -67,12 +67,12 @@
 <g id="Q04.1">
 <rect x="664" y="516" width="630" height="48" rx="8" fill="#f1f5f7"/>
 <text x="680" y="546.46" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#14645f">Q04.1</text>
-<text x="754" y="547.14" font-family="Arial, sans-serif" font-weight="400" font-size="21" fill="#122e43">При аварии RPO ≤ 24 ч и RTO ≤ 2 ч</text>
+<text x="754" y="547.14" font-family="Arial, sans-serif" font-weight="400" font-size="21" fill="#122e43">При аварии RPO ≤ 1 ч и RTO ≤ 2 ч</text>
 </g>
 <g id="Q04.2">
 <rect x="664" y="572" width="630" height="48" rx="8" fill="#f1f5f7"/>
 <text x="680" y="602.46" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#14645f">Q04.2</text>
-<text x="754" y="603.14" font-family="Arial, sans-serif" font-weight="400" font-size="21" fill="#122e43">При сбое почты учёт и подсказки доступны</text>
+<text x="754" y="603.14" font-family="Arial, sans-serif" font-weight="400" font-size="21" fill="#122e43">Запрос ≤ 15 мин от срока, учёт доступен при сбое</text>
 </g>
 </g>
 <g id="Q05">

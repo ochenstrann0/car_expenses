@@ -31,7 +31,7 @@ def check():
     ids = [r["id"] for r in req]
     assert len(set(ids)) == len(ids) == 13
     assert ids == [t["quality_id"] for t in trace]
-    assert all(r["status"] == "REVIEW" and r["priority"] in {"P1", "P2", "P3"} for r in req)
+    assert all(r["status"] == "ACCEPTED" and r["priority"] in {"P1", "P2", "P3"} for r in req)
     assert all(r["status"] == "ACCEPTED" for r in coverage + functions)
     assert values(trace, "function_ids") == values(functions, "id") == values(coverage, "function_id")
     assert values(trace, "goal_id") == {"D15"}
