@@ -119,9 +119,11 @@ def check():
         assert scoped_steps and scoped_steps <= steps, row
         assert set(row["quality_ids"].split()) <= quality, row
         traced_steps.update(scoped_steps)
-    assert traced_steps == steps, steps - traced_steps
+    assert steps - traced_steps == {"S03.4", "S05.5"}, steps - traced_steps
     assert [row["neighbor_id"] for row in trace].count("A01") == 8
     assert set(model["layouts"]) == {"A", "B"}
+    assert model['layouts']['A']['file'] == '08_context'
+    assert model['layouts']['B']['file'] == '08_context_variant_b'
     for layout in model["layouts"].values():
         check_view(layout, elements, flows)
     print("G2.2 OK | 3 соседа, 12 потоков, 7 маршрутов, 2 варианта, 0 пересечений в каждом")

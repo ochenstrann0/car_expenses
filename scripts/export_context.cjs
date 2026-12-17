@@ -52,7 +52,7 @@ function createSvg(layout) {
     const [x, y, w, h] = layout.boxes[id];
     const system = id === 'SYS';
     const fill = system ? colors.system : element.layer === 'Business' ? colors.business : colors.app;
-    const titleSize = system ? 23 : id === 'A03' ? 16 : 20;
+    const titleSize = system ? 23 : id === 'A03' ? 17 : id === 'A02' ? 18 : 20;
     const titleSpacing = titleSize + 6;
     const middle = x + w / 2;
     out.push(`<g id="${id}" data-type="${element.type}" data-layer="${element.layer}">`,
@@ -75,7 +75,7 @@ function createSvg(layout) {
     if (axis === 'h') {
       const gap = Math.abs(x2 - x1);
       labelLines.forEach((line, index) => {
-        text((x1 + x2) / 2, y1 - 11 - (labelLines.length - 1 - index) * 21, line, 18, 400, 'middle', gap - 12);
+        text((x1 + x2) / 2, y1 - 11 - (labelLines.length - 1 - index) * 21, line, 19, 400, 'middle', gap - 12);
       });
     } else {
       assert(side === 'left' || side === 'right', id);
