@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1528" height="612" viewBox="0 0 1528 612" role="img" aria-labelledby="title">
+<title id="title">BBV 2 · B05 · Планирование</title>
+<defs><marker id="arrow" viewBox="0 0 12 10" refX="12" refY="5" markerWidth="12" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 12 5 0 10Z" fill="#355367"/></marker></defs>
+<rect width="1528" height="612" fill="white"/><path d="M24 59H1504" stroke="#c6d6de"/>
+<text x="24" y="41" text-anchor="start" fill="#152935" font-family="Arial, sans-serif" font-size="31" font-weight="700">BBV 2 · Планирование</text>
+<text x="1504" y="40" text-anchor="end" fill="#152935" font-family="Arial, sans-serif" font-size="20" font-weight="400">ArchiMate · Flow</text>
+<g id="B05" data-type="ApplicationComponent" data-composition-parts="B05.1 B05.2 B05.3"><rect x="426" y="72" width="676" height="530" fill="#edf8fc" stroke="#355367" stroke-width="2"/>
+<g transform="translate(1067 82)" stroke="#152935" stroke-width="1.6" fill="none"><path d="M5 6V2h15v19H5v-4m0-4v-3"/><path d="M1 6h9v4H1zm0 7h9v4H1z"/></g>
+<text x="446" y="104" text-anchor="start" fill="#152935" font-family="Arial, sans-serif" font-size="22" font-weight="700">B05 · Планирование</text>
+</g>
+<g id="B01" data-type="ApplicationComponent"><rect x="24" y="129" width="202" height="131" fill="#d7eff8" stroke="#355367" stroke-width="1.6"/>
+<g transform="translate(191 139)" stroke="#152935" stroke-width="1.6" fill="none"><path d="M5 6V2h15v19H5v-4m0-4v-3"/><path d="M1 6h9v4H1zm0 7h9v4H1z"/></g>
+<text x="37" y="155" text-anchor="start" fill="#152935" font-family="Arial, sans-serif" font-size="18" font-weight="700">B01</text>
+<text x="125" y="213" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="20" font-weight="700">Веб-приложение</text>
+</g>
+<g id="B03" data-type="ApplicationComponent"><rect x="24" y="286" width="202" height="132" fill="#d7eff8" stroke="#355367" stroke-width="1.6"/>
+<g transform="translate(191 296)" stroke="#152935" stroke-width="1.6" fill="none"><path d="M5 6V2h15v19H5v-4m0-4v-3"/><path d="M1 6h9v4H1zm0 7h9v4H1z"/></g>
+<text x="37" y="312" text-anchor="start" fill="#152935" font-family="Arial, sans-serif" font-size="18" font-weight="700">B03</text>
+<text x="125" y="370" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="20" font-weight="700">Автомобили</text>
+</g>
+<g id="B06" data-type="ApplicationComponent"><rect x="24" y="444" width="202" height="131" fill="#d7eff8" stroke="#355367" stroke-width="1.6"/>
+<g transform="translate(191 454)" stroke="#152935" stroke-width="1.6" fill="none"><path d="M5 6V2h15v19H5v-4m0-4v-3"/><path d="M1 6h9v4H1zm0 7h9v4H1z"/></g>
+<text x="37" y="470" text-anchor="start" fill="#152935" font-family="Arial, sans-serif" font-size="18" font-weight="700">B06</text>
+<text x="125" y="515" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="20" font-weight="700">Бюджет и</text>
+<text x="125" y="540" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="20" font-weight="700">аналитика</text>
+</g>
+<g id="B05.1" data-type="ApplicationComponent"><rect x="450" y="129" width="202" height="446" fill="#bce6f6" stroke="#355367" stroke-width="1.6"/>
+<g transform="translate(617 139)" stroke="#152935" stroke-width="1.6" fill="none"><path d="M5 6V2h15v19H5v-4m0-4v-3"/><path d="M1 6h9v4H1zm0 7h9v4H1z"/></g>
+<text x="463" y="155" text-anchor="start" fill="#152935" font-family="Arial, sans-serif" font-size="18" font-weight="700">B05.1 · IF06</text>
+<text x="551" y="370" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="20" font-weight="700">События и сметы</text>
+</g>
+<g id="B05.2" data-type="ApplicationComponent"><rect x="876" y="129" width="202" height="131" fill="#bce6f6" stroke="#355367" stroke-width="1.6"/>
+<g transform="translate(1043 139)" stroke="#152935" stroke-width="1.6" fill="none"><path d="M5 6V2h15v19H5v-4m0-4v-3"/><path d="M1 6h9v4H1zm0 7h9v4H1z"/></g>
+<text x="889" y="155" text-anchor="start" fill="#152935" font-family="Arial, sans-serif" font-size="18" font-weight="700">B05.2 · IF06</text>
+<text x="977" y="200" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="20" font-weight="700">Завершение и</text>
+<text x="977" y="225" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="20" font-weight="700">связь</text>
+</g>
+<g id="B05.3" data-type="ApplicationComponent"><rect x="876" y="286" width="202" height="289" fill="#bce6f6" stroke="#355367" stroke-width="1.6"/>
+<g transform="translate(1043 296)" stroke="#152935" stroke-width="1.6" fill="none"><path d="M5 6V2h15v19H5v-4m0-4v-3"/><path d="M1 6h9v4H1zm0 7h9v4H1z"/></g>
+<text x="889" y="312" text-anchor="start" fill="#152935" font-family="Arial, sans-serif" font-size="18" font-weight="700">B05.3</text>
+<text x="977" y="449" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="20" font-weight="700">Напоминания</text>
+</g>
+<g id="B04" data-type="ApplicationComponent"><rect x="1302" y="129" width="202" height="131" fill="#d7eff8" stroke="#355367" stroke-width="1.6"/>
+<g transform="translate(1469 139)" stroke="#152935" stroke-width="1.6" fill="none"><path d="M5 6V2h15v19H5v-4m0-4v-3"/><path d="M1 6h9v4H1zm0 7h9v4H1z"/></g>
+<text x="1315" y="155" text-anchor="start" fill="#152935" font-family="Arial, sans-serif" font-size="18" font-weight="700">B04</text>
+<text x="1403" y="213" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="20" font-weight="700">Расходы и учёт</text>
+</g>
+<g id="B02" data-type="ApplicationComponent"><rect x="1302" y="286" width="202" height="132" fill="#d7eff8" stroke="#355367" stroke-width="1.6"/>
+<g transform="translate(1469 296)" stroke="#152935" stroke-width="1.6" fill="none"><path d="M5 6V2h15v19H5v-4m0-4v-3"/><path d="M1 6h9v4H1zm0 7h9v4H1z"/></g>
+<text x="1315" y="312" text-anchor="start" fill="#152935" font-family="Arial, sans-serif" font-size="18" font-weight="700">B02</text>
+<text x="1403" y="358" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="20" font-weight="700">Пользователи и</text>
+<text x="1403" y="383" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="20" font-weight="700">доступ</text>
+</g>
+<g id="A03" data-type="ApplicationComponent"><rect x="1302" y="444" width="202" height="131" fill="#d7eff8" stroke="#355367" stroke-width="1.6"/>
+<g transform="translate(1469 454)" stroke="#152935" stroke-width="1.6" fill="none"><path d="M5 6V2h15v19H5v-4m0-4v-3"/><path d="M1 6h9v4H1zm0 7h9v4H1z"/></g>
+<text x="1315" y="470" text-anchor="start" fill="#152935" font-family="Arial, sans-serif" font-size="18" font-weight="700">A03 · IF08</text>
+<text x="1403" y="503" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="20" font-weight="700">Собственный</text>
+<text x="1403" y="528" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="20" font-weight="700">сервис</text>
+<text x="1403" y="553" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="20" font-weight="700">уведомлений</text>
+</g>
+<g data-source="B01" data-target="B05.1" data-flow-ids="I07" data-relationship="Flow"><path d="M226 162L450 162" stroke="#355367" stroke-width="2.2" stroke-dasharray="8 5" fill="none" marker-end="url(#arrow)"/></g>
+<g data-source="B05.1" data-target="B01" data-flow-ids="I08" data-relationship="Flow"><path d="M450 228L226 228" stroke="#355367" stroke-width="2.2" stroke-dasharray="8 5" fill="none" marker-end="url(#arrow)"/></g>
+<text x="326" y="190" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="18" font-weight="700">→ I07   ·   ← I08</text>
+<text x="326" y="213" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="19" font-weight="400">Смета и история</text>
+<g data-source="B03" data-target="B05.1" data-flow-ids="I14" data-relationship="Flow"><path d="M226 319L450 319" stroke="#355367" stroke-width="2.2" stroke-dasharray="8 5" fill="none" marker-end="url(#arrow)"/></g>
+<g data-source="B05.1" data-target="B03" data-flow-ids="I13" data-relationship="Flow"><path d="M450 385L226 385" stroke="#355367" stroke-width="2.2" stroke-dasharray="8 5" fill="none" marker-end="url(#arrow)"/></g>
+<text x="326" y="347" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="18" font-weight="700">→ I14   ·   ← I13</text>
+<text x="326" y="370" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="19" font-weight="400">Режим и архив</text>
+<g data-source="B06" data-target="B05.1" data-flow-ids="I21" data-relationship="Flow"><path d="M226 477L450 477" stroke="#355367" stroke-width="2.2" stroke-dasharray="8 5" fill="none" marker-end="url(#arrow)"/></g>
+<g data-source="B05.1" data-target="B06" data-flow-ids="I22" data-relationship="Flow"><path d="M450 543L226 543" stroke="#355367" stroke-width="2.2" stroke-dasharray="8 5" fill="none" marker-end="url(#arrow)"/></g>
+<text x="326" y="505" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="18" font-weight="700">→ I21   ·   ← I22</text>
+<text x="326" y="528" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="19" font-weight="400">Открытый план</text>
+<g data-source="B05.1" data-target="B05.2" data-flow-ids="J15" data-relationship="Flow"><path d="M652 162L876 162" stroke="#355367" stroke-width="2.2" stroke-dasharray="8 5" fill="none" marker-end="url(#arrow)"/></g>
+<g data-source="B05.2" data-target="B05.1" data-flow-ids="J16" data-relationship="Flow"><path d="M876 228L652 228" stroke="#355367" stroke-width="2.2" stroke-dasharray="8 5" fill="none" marker-end="url(#arrow)"/></g>
+<text x="764" y="190" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="18" font-weight="700">→ J15   ·   ← J16</text>
+<text x="764" y="213" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="19" font-weight="400">Состав и связь</text>
+<g data-source="B05.1" data-target="B05.3" data-flow-ids="J17" data-relationship="Flow"><path d="M652 398L876 398" stroke="#355367" stroke-width="2.2" stroke-dasharray="8 5" fill="none" marker-end="url(#arrow)"/></g>
+<g data-source="B05.3" data-target="B05.1" data-flow-ids="J18" data-relationship="Flow"><path d="M876 464L652 464" stroke="#355367" stroke-width="2.2" stroke-dasharray="8 5" fill="none" marker-end="url(#arrow)"/></g>
+<text x="764" y="426" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="18" font-weight="700">→ J17   ·   ← J18</text>
+<text x="764" y="449" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="19" font-weight="400">Срок и состояние</text>
+<g data-source="B05.2" data-target="B04" data-flow-ids="I17" data-relationship="Flow"><path d="M1078 162L1302 162" stroke="#355367" stroke-width="2.2" stroke-dasharray="8 5" fill="none" marker-end="url(#arrow)"/></g>
+<g data-source="B04" data-target="B05.2" data-flow-ids="I18" data-relationship="Flow"><path d="M1302 228L1078 228" stroke="#355367" stroke-width="2.2" stroke-dasharray="8 5" fill="none" marker-end="url(#arrow)"/></g>
+<text x="1202" y="190" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="18" font-weight="700">→ I17   ·   ← I18</text>
+<text x="1202" y="213" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="19" font-weight="400">Оплата и связь</text>
+<g data-source="B05.3" data-target="B02" data-flow-ids="I23" data-relationship="Flow"><path d="M1078 319L1302 319" stroke="#355367" stroke-width="2.2" stroke-dasharray="8 5" fill="none" marker-end="url(#arrow)"/></g>
+<g data-source="B02" data-target="B05.3" data-flow-ids="I24" data-relationship="Flow"><path d="M1302 385L1078 385" stroke="#355367" stroke-width="2.2" stroke-dasharray="8 5" fill="none" marker-end="url(#arrow)"/></g>
+<text x="1202" y="347" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="18" font-weight="700">→ I23   ·   ← I24</text>
+<text x="1202" y="370" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="19" font-weight="400">Допуск адреса</text>
+<g data-source="B05.3" data-target="A03" data-flow-ids="X11.2" data-relationship="Flow"><path d="M1078 477L1302 477" stroke="#355367" stroke-width="2.2" stroke-dasharray="8 5" fill="none" marker-end="url(#arrow)"/></g>
+<g data-source="A03" data-target="B05.3" data-flow-ids="X12.2" data-relationship="Flow"><path d="M1302 543L1078 543" stroke="#355367" stroke-width="2.2" stroke-dasharray="8 5" fill="none" marker-end="url(#arrow)"/></g>
+<text x="1202" y="505" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="18" font-weight="700">→ X11.2   ·   ← X12.2</text>
+<text x="1202" y="528" text-anchor="middle" fill="#152935" font-family="Arial, sans-serif" font-size="19" font-weight="400">Напоминание</text>
+</svg>
