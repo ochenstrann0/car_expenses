@@ -43,7 +43,7 @@ function drawNode(id, { box: [x, y, w, h], type, label }) {
   } else if (['B02', 'B03', 'B04', 'B05', 'B06'].includes(id)) {
     const [identifier, name] = label[0].split(' · ');
     text(x + 12, y + 21, `${identifier} · ${label[2]}`, 15, w - 58, { anchor: 'start', weight: 700 });
-    text(x + w / 2, y + h / 2 + 3, name, 20, w - 16, { weight: 700 });
+    text(x + w / 2, y + h / 2 + 3, name, id === 'B06' ? 18 : 20, w - 16, { weight: 700 });
     text(x + w / 2, y + h / 2 + 27, label[1], 17, w - 16);
   } else {
     const idOnly = /^[AB]\d+$/.test(label[0]);
@@ -100,9 +100,9 @@ for (const { points, from, to: target, label } of resolved.filter(row => row.lab
   const [[x, y], [to]] = points;
   const leftBoundary = [from, target].some(id => id === 'A01' || id === 'A02');
   const left = Math.min(x, to);
-  const right = leftBoundary ? nodes.SYS.box[0] : Math.max(x, to);
+  const right = leftBoundary ? nodes.SYS.box[0] : [from, target].includes('A03') ? nodes.SYS.box[0] + nodes.SYS.box[2] : Math.max(x, to);
   label.forEach((value, i) => text((left + right) / 2, y - 10 - (label.length - 1 - i) * 21,
-    value, 18, right - left - 12));
+    value, from === 'B02' || from === 'B05' ? 17 : 18, right - left - 12));
 }
 for (const { at: [x, y], rotate, ids, label } of pairedLabels) {
   if (rotate) {
@@ -111,7 +111,7 @@ for (const { at: [x, y], rotate, ids, label } of pairedLabels) {
     out.push('</g>');
   } else {
     out.push(`<g data-flow-caption="${ids.join(' ')}">`);
-    label.forEach((value, i) => text(x, y + i * 20, value, 17, 174));
+    label.forEach((value, i) => text(x, y + i * 20, value, 17, x > 1024 ? 54 : 174));
     out.push('</g>');
   }
 }

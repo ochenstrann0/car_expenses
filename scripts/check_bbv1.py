@@ -152,6 +152,12 @@ def check():
         assert assigned <= blocks
         links = set(row["flow_ids"].split())
         assert links and links <= set(records)
+        if "I09" in links:
+            assert {"I15", "I16"} <= links and "B03" in assigned
+        if row["step_id"] in {"S03.5", "S03-A2", "S03-A3", "S03-A4"}:
+            assert row["linked_coordinator"] == "B05"
+            assert {"X06", "I06", "I17", "I18"} <= links
+            assert row["lead_block"] == ("B04" if row["step_id"] == "S03.5" else "B05")
         used_blocks = {node for i in links for node in records[i]} & blocks
         assert used_blocks <= assigned
         if row["step_id"] in {"S03.4", "S05.5"}:
