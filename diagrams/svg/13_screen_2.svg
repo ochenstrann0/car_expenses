@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="990" viewBox="0 0 1600 990"><title>Выбор машины и итог месяца</title><defs><marker id="arrow" markerWidth="16" markerHeight="16" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 1L15 8L0 15Z" fill="#14324B"/></marker><marker id="hollow" markerWidth="22" markerHeight="22" refX="21" refY="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 2L21 11L1 20Z" stroke="#14324B" fill="white" stroke-width="2"/></marker></defs>
+<rect x="0" y="0" width="1600" height="990" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="32" y="56" font-family="Arial, sans-serif" font-size="38" font-weight="700" text-anchor="start" fill="#14324B">Выбор машины и итог месяца</text>
+<text x="1568" y="55" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="end" fill="#086859">S01   /   S06</text>
+<rect x="32" y="104" width="750" height="767" rx="19" fill="#FFFFFF" stroke="#C8D6DF" stroke-width="2"/>
+<rect x="32" y="105" width="750" height="77" rx="12" fill="#14324B" stroke="#14324B" stroke-width="2"/>
+<text x="57" y="156" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="white">Профиль автовладельца</text>
+<text x="752" y="155" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="end" fill="#B5E5D9">03</text>
+<text x="60" y="244" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start" fill="#14324B">Мои автомобили</text>
+<rect x="60.0" y="280" width="342.0" height="60" rx="10" fill="#086859" stroke="#086859" stroke-width="2"/>
+<text x="231.0" y="319" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="white">Активные</text>
+<rect x="412.0" y="280" width="342.0" height="60" rx="10" fill="#F4F7FA" stroke="#C8D6DF" stroke-width="2"/>
+<text x="583.0" y="319" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#14324B">Архив</text>
+<text x="60" y="402" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#425E72">Название</text>
+<rect x="351.47999999999996" y="363" width="402.52" height="59" rx="7" fill="white" stroke="#8AA1B1" stroke-width="2"/>
+<text x="364.47999999999996" y="402" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#14324B">Автомобиль А</text>
+<rect x="60.0" y="446" width="224.66666666666666" height="60" rx="10" fill="#086859" stroke="#086859" stroke-width="2"/>
+<text x="172.33333333333331" y="485" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="white">Выбрать</text>
+<rect x="294.66666666666663" y="446" width="224.66666666666666" height="60" rx="10" fill="#F4F7FA" stroke="#C8D6DF" stroke-width="2"/>
+<text x="406.99999999999994" y="485" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#14324B">Изменить</text>
+<rect x="529.3333333333333" y="446" width="224.66666666666666" height="60" rx="10" fill="#F4F7FA" stroke="#C8D6DF" stroke-width="2"/>
+<text x="641.6666666666666" y="485" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#14324B">В архив</text>
+<rect x="60" y="529" width="694" height="62" rx="9" fill="#FFF0E8" stroke="none" stroke-width="2"/>
+<text x="74" y="569" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#9E4427">Сначала закройте событие «Замена шин».</text>
+<rect x="60" y="612" width="694" height="62" rx="9" fill="#EFF5FA" stroke="none" stroke-width="2"/>
+<text x="74" y="652" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#425E72">Автомобиль Б     Архив, только чтение</text>
+<rect x="60.0" y="695" width="342.0" height="60" rx="10" fill="#086859" stroke="#086859" stroke-width="2"/>
+<text x="231.0" y="734" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="white">История</text>
+<rect x="412.0" y="695" width="342.0" height="60" rx="10" fill="#F4F7FA" stroke="#C8D6DF" stroke-width="2"/>
+<text x="583.0" y="734" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#14324B">Восстановить</text>
+<rect x="60.0" y="778" width="694.0" height="60" rx="10" fill="#086859" stroke="#086859" stroke-width="2"/>
+<text x="407.0" y="817" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="white">Добавить автомобиль</text>
+<rect x="818" y="104" width="750" height="767" rx="19" fill="#FFFFFF" stroke="#C8D6DF" stroke-width="2"/>
+<rect x="818" y="105" width="750" height="77" rx="12" fill="#14324B" stroke="#14324B" stroke-width="2"/>
+<text x="843" y="156" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="white">Автомобиль А      /      Январь</text>
+<text x="1538" y="155" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="end" fill="#B5E5D9">04</text>
+<text x="846" y="244" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start" fill="#14324B">Январь   /   Сменить месяц</text>
+<rect x="846" y="280" width="694" height="62" rx="8" fill="#F2F6F9" stroke="none" stroke-width="2"/>
+<text x="862" y="321" font-family="Arial, sans-serif" font-size="26" font-weight="400" text-anchor="start" fill="#14324B">Оплачено</text>
+<text x="1524" y="321" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="end" fill="#14324B">12 200 ₽</text>
+<rect x="846" y="363" width="694" height="62" rx="8" fill="#F2F6F9" stroke="none" stroke-width="2"/>
+<text x="862" y="404" font-family="Arial, sans-serif" font-size="26" font-weight="400" text-anchor="start" fill="#14324B">Открытый план</text>
+<text x="1524" y="404" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="end" fill="#14324B">2 000 ₽</text>
+<rect x="846" y="446" width="694" height="62" rx="8" fill="#E1F3EE" stroke="none" stroke-width="2"/>
+<text x="862" y="487" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#14324B">Ожидаемые расходы</text>
+<text x="1524" y="487" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="end" fill="#086859">14 200 ₽</text>
+<rect x="846" y="546" width="694" height="26" rx="0" fill="#E4EBF0" stroke="none" stroke-width="2"/>
+<rect x="846" y="546" width="564.453102" height="26" rx="0" fill="#086859" stroke="none" stroke-width="2"/>
+<rect x="1410.453102" y="546" width="92.533102" height="26" rx="0" fill="#80CEBC" stroke="none" stroke-width="2"/>
+<rect x="846" y="612" width="694" height="62" rx="9" fill="#EFF5FA" stroke="none" stroke-width="2"/>
+<text x="860" y="652" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#425E72">Остаток после оплат 2 800 ₽ из 15 000 ₽.</text>
+<rect x="846" y="695" width="694" height="62" rx="8" fill="#E1F3EE" stroke="none" stroke-width="2"/>
+<text x="862" y="736" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#14324B">Ожидаемый остаток</text>
+<text x="1524" y="736" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="end" fill="#086859">800 ₽</text>
+<rect x="846.0" y="778" width="224.66666666666666" height="60" rx="10" fill="#086859" stroke="#086859" stroke-width="2"/>
+<text x="958.3333333333334" y="817" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="white">Расход</text>
+<rect x="1080.6666666666667" y="778" width="224.66666666666666" height="60" rx="10" fill="#F4F7FA" stroke="#C8D6DF" stroke-width="2"/>
+<text x="1193.0" y="817" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#14324B">Событие</text>
+<rect x="1315.3333333333333" y="778" width="224.66666666666666" height="60" rx="10" fill="#F4F7FA" stroke="#C8D6DF" stroke-width="2"/>
+<text x="1427.6666666666665" y="817" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#14324B">К аналитике</text>
+<text x="35" y="944" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="start" fill="#425E72">Выбор машины меняет журнал, план и лимит вместе. На полосе тёмная часть показывает факт, светлая — план.</text>
+</svg>

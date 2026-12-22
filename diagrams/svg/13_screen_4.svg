@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="990" viewBox="0 0 1600 990"><title>Планирование и сроки</title><defs><marker id="arrow" markerWidth="16" markerHeight="16" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 1L15 8L0 15Z" fill="#14324B"/></marker><marker id="hollow" markerWidth="22" markerHeight="22" refX="21" refY="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 2L21 11L1 20Z" stroke="#14324B" fill="white" stroke-width="2"/></marker></defs>
+<rect x="0" y="0" width="1600" height="990" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="32" y="56" font-family="Arial, sans-serif" font-size="38" font-weight="700" text-anchor="start" fill="#14324B">Планирование и сроки</text>
+<text x="1568" y="55" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="end" fill="#086859">S04</text>
+<rect x="32" y="104" width="750" height="767" rx="19" fill="#FFFFFF" stroke="#C8D6DF" stroke-width="2"/>
+<rect x="32" y="105" width="750" height="77" rx="12" fill="#14324B" stroke="#14324B" stroke-width="2"/>
+<text x="57" y="156" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="white">Автомобиль А      /      Январь</text>
+<text x="752" y="155" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="end" fill="#B5E5D9">07</text>
+<text x="60" y="244" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start" fill="#14324B">Плановые события</text>
+<rect x="60.0" y="280" width="342.0" height="60" rx="10" fill="#086859" stroke="#086859" stroke-width="2"/>
+<text x="231.0" y="319" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="white">Открытые</text>
+<rect x="412.0" y="280" width="342.0" height="60" rx="10" fill="#F4F7FA" stroke="#C8D6DF" stroke-width="2"/>
+<text x="583.0" y="319" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#14324B">История</text>
+<rect x="60" y="363" width="694" height="62" rx="8" fill="#F2F6F9" stroke="none" stroke-width="2"/>
+<text x="76" y="404" font-family="Arial, sans-serif" font-size="26" font-weight="400" text-anchor="start" fill="#14324B">20.01    ТО</text>
+<text x="738" y="404" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="end" fill="#14324B">5 000 ₽</text>
+<rect x="60" y="446" width="694" height="62" rx="9" fill="#EFF5FA" stroke="none" stroke-width="2"/>
+<text x="74" y="486" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#425E72">17.01 в 09:00    Письмо принято сервисом</text>
+<rect x="60" y="529" width="694" height="62" rx="8" fill="#F2F6F9" stroke="none" stroke-width="2"/>
+<text x="76" y="570" font-family="Arial, sans-serif" font-size="26" font-weight="400" text-anchor="start" fill="#14324B">30.01    Замена шин</text>
+<text x="738" y="570" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="end" fill="#14324B">2 000 ₽</text>
+<rect x="60" y="612" width="694" height="62" rx="9" fill="#FFF0E8" stroke="none" stroke-width="2"/>
+<text x="74" y="652" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#9E4427">Просрочено на 01.02. Сумма остаётся в январе.</text>
+<rect x="60.0" y="695" width="224.66666666666666" height="60" rx="10" fill="#086859" stroke="#086859" stroke-width="2"/>
+<text x="172.33333333333331" y="734" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="white">Изменить</text>
+<rect x="294.66666666666663" y="695" width="224.66666666666666" height="60" rx="10" fill="#F4F7FA" stroke="#C8D6DF" stroke-width="2"/>
+<text x="406.99999999999994" y="734" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#14324B">Перенести</text>
+<rect x="529.3333333333333" y="695" width="224.66666666666666" height="60" rx="10" fill="#F4F7FA" stroke="#C8D6DF" stroke-width="2"/>
+<text x="641.6666666666666" y="734" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#14324B">Отменить</text>
+<rect x="60.0" y="778" width="342.0" height="60" rx="10" fill="#086859" stroke="#086859" stroke-width="2"/>
+<text x="231.0" y="817" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="white">Завершить ТО</text>
+<rect x="412.0" y="778" width="342.0" height="60" rx="10" fill="#F4F7FA" stroke="#C8D6DF" stroke-width="2"/>
+<text x="583.0" y="817" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#14324B">Создать событие</text>
+<rect x="818" y="104" width="750" height="767" rx="19" fill="#FFFFFF" stroke="#C8D6DF" stroke-width="2"/>
+<rect x="818" y="105" width="750" height="77" rx="12" fill="#14324B" stroke="#14324B" stroke-width="2"/>
+<text x="843" y="156" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="white">Автомобиль А      /      Январь</text>
+<text x="1538" y="155" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="end" fill="#B5E5D9">08</text>
+<text x="846" y="244" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start" fill="#14324B">Смета обслуживания</text>
+<text x="846" y="319" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#425E72">Событие и дата</text>
+<rect x="1137.48" y="280" width="402.52" height="59" rx="7" fill="white" stroke="#8AA1B1" stroke-width="2"/>
+<text x="1150.48" y="319" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#14324B">ТО     20.01</text>
+<text x="846" y="402" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#425E72">1    Услуги автосервиса</text>
+<rect x="1137.48" y="363" width="402.52" height="59" rx="7" fill="white" stroke="#8AA1B1" stroke-width="2"/>
+<text x="1150.48" y="402" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#14324B">Замена масла     3 000 ₽    ×</text>
+<text x="846" y="485" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#425E72">2    Расходные материалы</text>
+<rect x="1137.48" y="446" width="402.52" height="59" rx="7" fill="white" stroke="#8AA1B1" stroke-width="2"/>
+<text x="1150.48" y="485" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#14324B">Масло    Цена не указана    ×</text>
+<rect x="846" y="529" width="694" height="62" rx="9" fill="#FFF0E8" stroke="none" stroke-width="2"/>
+<text x="860" y="569" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#9E4427">Известно 3 000 ₽. Итог пока не определён.</text>
+<rect x="846.0" y="612" width="342.0" height="60" rx="10" fill="#086859" stroke="#086859" stroke-width="2"/>
+<text x="1017.0" y="651" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="white">Добавить позицию</text>
+<rect x="1198.0" y="612" width="342.0" height="60" rx="10" fill="#F4F7FA" stroke="#C8D6DF" stroke-width="2"/>
+<text x="1369.0" y="651" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#14324B">Указать цену</text>
+<text x="846" y="734" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#425E72">Напоминание</text>
+<rect x="1137.48" y="695" width="402.52" height="59" rx="7" fill="white" stroke="#8AA1B1" stroke-width="2"/>
+<text x="1150.48" y="734" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#14324B">За 3 дня     09:00    Москва</text>
+<rect x="846.0" y="778" width="224.66666666666666" height="60" rx="10" fill="#086859" stroke="#086859" stroke-width="2"/>
+<text x="958.3333333333334" y="817" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="white">Почта включена</text>
+<rect x="1080.6666666666667" y="778" width="224.66666666666666" height="60" rx="10" fill="#F4F7FA" stroke="#C8D6DF" stroke-width="2"/>
+<text x="1193.0" y="817" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#14324B">Отключить</text>
+<rect x="1315.3333333333333" y="778" width="224.66666666666666" height="60" rx="10" fill="#F4F7FA" stroke="#C8D6DF" stroke-width="2"/>
+<text x="1427.6666666666665" y="817" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#14324B">Сохранить</text>
+<text x="35" y="944" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="start" fill="#425E72">Слева пример просрочки до завершения. Справа ввод сметы. Оценка масла 2 000 ₽ даст полный план ТО 5 000 ₽.</text>
+</svg>

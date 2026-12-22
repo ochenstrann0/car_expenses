@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="990" viewBox="0 0 1600 990"><title>Мобильная версия</title><defs><marker id="arrow" markerWidth="16" markerHeight="16" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 1L15 8L0 15Z" fill="#14324B"/></marker><marker id="hollow" markerWidth="22" markerHeight="22" refX="21" refY="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 2L21 11L1 20Z" stroke="#14324B" fill="white" stroke-width="2"/></marker></defs>
+<rect x="0" y="0" width="1600" height="990" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="35" y="55" font-family="Arial, sans-serif" font-size="38" font-weight="700" text-anchor="start" fill="#14324B">Три действия со смартфона</text>
+<rect x="52" y="99" width="460" height="841" rx="40" fill="#14324B" stroke="#14324B" stroke-width="2"/>
+<rect x="64" y="115" width="436" height="808" rx="32" fill="white" stroke="none" stroke-width="2"/>
+<text x="89" y="177" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="start" fill="#086859">Автомобиль А     /     Январь</text>
+<text x="89" y="247" font-family="Arial, sans-serif" font-size="37" font-weight="700" text-anchor="start" fill="#14324B">Сводка</text>
+<text x="90" y="306" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#425E72">Оплачено</text>
+<rect x="88" y="323" width="385" height="65" rx="10" fill="#F1F6F9" stroke="#C8D6DF" stroke-width="2"/>
+<text x="106" y="367" font-family="Arial, sans-serif" font-size="31" font-weight="700" text-anchor="start" fill="#14324B">12 200 ₽</text>
+<text x="90" y="430" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#425E72">План</text>
+<rect x="88" y="447" width="385" height="65" rx="10" fill="#F1F6F9" stroke="#C8D6DF" stroke-width="2"/>
+<text x="106" y="491" font-family="Arial, sans-serif" font-size="31" font-weight="700" text-anchor="start" fill="#14324B">2 000 ₽</text>
+<text x="90" y="554" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#425E72">Прогноз</text>
+<rect x="88" y="571" width="385" height="65" rx="10" fill="#F1F6F9" stroke="#C8D6DF" stroke-width="2"/>
+<text x="106" y="615" font-family="Arial, sans-serif" font-size="31" font-weight="700" text-anchor="start" fill="#14324B">14 200 ₽</text>
+<text x="90" y="709" font-family="Arial, sans-serif" font-size="26" font-weight="400" text-anchor="start" fill="#425E72">После оплат 2 800 ₽</text>
+<text x="90" y="752" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#086859">Ожидается 800 ₽</text>
+<rect x="87" y="807" width="390" height="60" rx="10" fill="#086859" stroke="#086859" stroke-width="2"/>
+<text x="282.0" y="846" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="white">Открыть журнал</text>
+<rect x="567" y="99" width="460" height="841" rx="40" fill="#14324B" stroke="#14324B" stroke-width="2"/>
+<rect x="579" y="115" width="436" height="808" rx="32" fill="white" stroke="none" stroke-width="2"/>
+<text x="604" y="177" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="start" fill="#086859">Автомобиль А     /     Январь</text>
+<text x="604" y="247" font-family="Arial, sans-serif" font-size="37" font-weight="700" text-anchor="start" fill="#14324B">Заправка</text>
+<text x="605" y="306" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#425E72">Дата</text>
+<rect x="603" y="323" width="385" height="65" rx="10" fill="#F1F6F9" stroke="#C8D6DF" stroke-width="2"/>
+<text x="621" y="367" font-family="Arial, sans-serif" font-size="31" font-weight="700" text-anchor="start" fill="#14324B">04.01</text>
+<text x="605" y="430" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#425E72">Топливо</text>
+<rect x="603" y="447" width="385" height="65" rx="10" fill="#F1F6F9" stroke="#C8D6DF" stroke-width="2"/>
+<text x="621" y="491" font-family="Arial, sans-serif" font-size="31" font-weight="700" text-anchor="start" fill="#14324B">2 600 ₽</text>
+<text x="605" y="554" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#425E72">Объём</text>
+<rect x="603" y="571" width="385" height="65" rx="10" fill="#F1F6F9" stroke="#C8D6DF" stroke-width="2"/>
+<text x="621" y="615" font-family="Arial, sans-serif" font-size="31" font-weight="700" text-anchor="start" fill="#14324B">40,000 л</text>
+<text x="605" y="709" font-family="Arial, sans-serif" font-size="26" font-weight="400" text-anchor="start" fill="#425E72">Цена 65 ₽/л</text>
+<text x="605" y="752" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#086859">Чек на 2 600 ₽</text>
+<rect x="602" y="807" width="390" height="60" rx="10" fill="#086859" stroke="#086859" stroke-width="2"/>
+<text x="797.0" y="846" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="white">Записать расход</text>
+<rect x="1082" y="99" width="460" height="841" rx="40" fill="#14324B" stroke="#14324B" stroke-width="2"/>
+<rect x="1094" y="115" width="436" height="808" rx="32" fill="white" stroke="none" stroke-width="2"/>
+<text x="1119" y="177" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="start" fill="#086859">Автомобиль А     /     Январь</text>
+<text x="1119" y="247" font-family="Arial, sans-serif" font-size="37" font-weight="700" text-anchor="start" fill="#14324B">Завершение</text>
+<text x="1120" y="306" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#425E72">ТО</text>
+<rect x="1118" y="323" width="385" height="65" rx="10" fill="#F1F6F9" stroke="#C8D6DF" stroke-width="2"/>
+<text x="1136" y="367" font-family="Arial, sans-serif" font-size="31" font-weight="700" text-anchor="start" fill="#14324B">20.01</text>
+<text x="1120" y="430" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#425E72">Оплата</text>
+<rect x="1118" y="447" width="385" height="65" rx="10" fill="#F1F6F9" stroke="#C8D6DF" stroke-width="2"/>
+<text x="1136" y="491" font-family="Arial, sans-serif" font-size="31" font-weight="700" text-anchor="start" fill="#14324B">21.01</text>
+<text x="1120" y="554" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#425E72">Сумма</text>
+<rect x="1118" y="571" width="385" height="65" rx="10" fill="#F1F6F9" stroke="#C8D6DF" stroke-width="2"/>
+<text x="1136" y="615" font-family="Arial, sans-serif" font-size="31" font-weight="700" text-anchor="start" fill="#14324B">6 200 ₽</text>
+<text x="1120" y="709" font-family="Arial, sans-serif" font-size="26" font-weight="400" text-anchor="start" fill="#425E72">Из журнала расходов</text>
+<text x="1120" y="752" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#086859">Без новой оплаты</text>
+<rect x="1117" y="807" width="390" height="60" rx="10" fill="#086859" stroke="#086859" stroke-width="2"/>
+<text x="1312.0" y="846" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="white">Связать и завершить</text>
+</svg>

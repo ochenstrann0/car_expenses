@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="990" viewBox="0 0 1600 990"><title>Аналитика и администрирование</title><defs><marker id="arrow" markerWidth="16" markerHeight="16" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 1L15 8L0 15Z" fill="#14324B"/></marker><marker id="hollow" markerWidth="22" markerHeight="22" refX="21" refY="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 2L21 11L1 20Z" stroke="#14324B" fill="white" stroke-width="2"/></marker></defs>
+<rect x="0" y="0" width="1600" height="990" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="32" y="56" font-family="Arial, sans-serif" font-size="38" font-weight="700" text-anchor="start" fill="#14324B">Аналитика и администрирование</text>
+<text x="1568" y="55" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="end" fill="#086859">S06   /   S01-ADM</text>
+<rect x="32" y="104" width="750" height="767" rx="19" fill="#FFFFFF" stroke="#C8D6DF" stroke-width="2"/>
+<rect x="32" y="105" width="750" height="77" rx="12" fill="#14324B" stroke="#14324B" stroke-width="2"/>
+<text x="57" y="156" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="white">Автомобиль А      /      Январь</text>
+<text x="752" y="155" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="end" fill="#B5E5D9">11</text>
+<text x="60" y="244" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start" fill="#14324B">Бюджет и категории</text>
+<text x="60" y="319" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#425E72">Месячный лимит</text>
+<rect x="351.47999999999996" y="280" width="402.52" height="59" rx="7" fill="white" stroke="#8AA1B1" stroke-width="2"/>
+<text x="364.47999999999996" y="319" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#14324B">15 000 ₽</text>
+<rect x="60.0" y="363" width="342.0" height="60" rx="10" fill="#086859" stroke="#086859" stroke-width="2"/>
+<text x="231.0" y="402" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="white">Изменить</text>
+<rect x="412.0" y="363" width="342.0" height="60" rx="10" fill="#F4F7FA" stroke="#C8D6DF" stroke-width="2"/>
+<text x="583.0" y="402" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#14324B">Удалить лимит</text>
+<rect x="60" y="446" width="694" height="62" rx="8" fill="#F2F6F9" stroke="none" stroke-width="2"/>
+<text x="76" y="487" font-family="Arial, sans-serif" font-size="26" font-weight="400" text-anchor="start" fill="#14324B">Услуги автосервиса</text>
+<text x="738" y="487" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="end" fill="#14324B">3 500 ₽</text>
+<rect x="60" y="529" width="694" height="62" rx="8" fill="#F2F6F9" stroke="none" stroke-width="2"/>
+<text x="76" y="570" font-family="Arial, sans-serif" font-size="26" font-weight="400" text-anchor="start" fill="#14324B">Расходные материалы</text>
+<text x="738" y="570" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="end" fill="#14324B">2 700 ₽</text>
+<rect x="60" y="612" width="694" height="62" rx="8" fill="#F2F6F9" stroke="none" stroke-width="2"/>
+<text x="76" y="653" font-family="Arial, sans-serif" font-size="26" font-weight="400" text-anchor="start" fill="#14324B">Страхование</text>
+<text x="738" y="653" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="end" fill="#14324B">3 400 ₽</text>
+<rect x="60" y="695" width="694" height="62" rx="8" fill="#F2F6F9" stroke="none" stroke-width="2"/>
+<text x="76" y="736" font-family="Arial, sans-serif" font-size="26" font-weight="400" text-anchor="start" fill="#14324B">Топливо    40 л</text>
+<text x="738" y="736" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="end" fill="#14324B">2 600 ₽</text>
+<rect x="60" y="778" width="694" height="62" rx="8" fill="#E1F3EE" stroke="none" stroke-width="2"/>
+<text x="76" y="819" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#14324B">Средняя цена литра</text>
+<text x="738" y="819" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="end" fill="#086859">65 ₽/л</text>
+<rect x="818" y="104" width="750" height="767" rx="19" fill="#FFFFFF" stroke="#C8D6DF" stroke-width="2"/>
+<rect x="818" y="105" width="750" height="77" rx="12" fill="#14324B" stroke="#14324B" stroke-width="2"/>
+<text x="843" y="156" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="white">Администратор</text>
+<text x="1538" y="155" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="end" fill="#B5E5D9">12</text>
+<text x="846" y="244" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start" fill="#14324B">Доступ к профилю</text>
+<text x="846" y="319" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#425E72">Профиль</text>
+<rect x="1137.48" y="280" width="402.52" height="59" rx="7" fill="white" stroke="#8AA1B1" stroke-width="2"/>
+<text x="1150.48" y="319" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#14324B">owner@example.org</text>
+<rect x="846" y="363" width="694" height="62" rx="8" fill="#F2F6F9" stroke="none" stroke-width="2"/>
+<text x="862" y="404" font-family="Arial, sans-serif" font-size="26" font-weight="400" text-anchor="start" fill="#14324B">Почта</text>
+<text x="1524" y="404" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="end" fill="#14324B">Подтверждена</text>
+<rect x="846" y="446" width="694" height="62" rx="8" fill="#F2F6F9" stroke="none" stroke-width="2"/>
+<text x="862" y="487" font-family="Arial, sans-serif" font-size="26" font-weight="400" text-anchor="start" fill="#14324B">Состояние</text>
+<text x="1524" y="487" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="end" fill="#14324B">Активна</text>
+<text x="846" y="568" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#425E72">Основание</text>
+<rect x="1137.48" y="529" width="402.52" height="59" rx="7" fill="white" stroke="#8AA1B1" stroke-width="2"/>
+<text x="1150.48" y="568" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#14324B">Обращение владельца</text>
+<rect x="846" y="612" width="694" height="62" rx="9" fill="#FFF0E8" stroke="none" stroke-width="2"/>
+<text x="860" y="652" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#9E4427">Заблокировать профиль и завершить все сеансы?</text>
+<rect x="846.0" y="695" width="342.0" height="60" rx="10" fill="#086859" stroke="#086859" stroke-width="2"/>
+<text x="1017.0" y="734" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="white">Отмена</text>
+<rect x="1198.0" y="695" width="342.0" height="60" rx="10" fill="#F4F7FA" stroke="#C8D6DF" stroke-width="2"/>
+<text x="1369.0" y="734" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#14324B">Подтвердить блокировку</text>
+<rect x="846" y="778" width="694" height="62" rx="9" fill="#EFF5FA" stroke="none" stroke-width="2"/>
+<text x="860" y="818" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#425E72">После блокировки — «Снять запрет» с основанием.</text>
+<text x="35" y="944" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="start" fill="#425E72">Показаны разные роли. В административной панели нет переходов к автомобилям, расходам или аналитике владельца.</text>
+</svg>

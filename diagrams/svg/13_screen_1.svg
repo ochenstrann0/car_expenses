@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="990" viewBox="0 0 1600 990"><title>Доступ к кабинету</title><defs><marker id="arrow" markerWidth="16" markerHeight="16" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 1L15 8L0 15Z" fill="#14324B"/></marker><marker id="hollow" markerWidth="22" markerHeight="22" refX="21" refY="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 2L21 11L1 20Z" stroke="#14324B" fill="white" stroke-width="2"/></marker></defs>
+<rect x="0" y="0" width="1600" height="990" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="32" y="56" font-family="Arial, sans-serif" font-size="38" font-weight="700" text-anchor="start" fill="#14324B">Доступ к кабинету</text>
+<text x="1568" y="55" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="end" fill="#086859">S01</text>
+<rect x="32" y="104" width="750" height="767" rx="19" fill="#FFFFFF" stroke="#C8D6DF" stroke-width="2"/>
+<rect x="32" y="105" width="750" height="77" rx="12" fill="#14324B" stroke="#14324B" stroke-width="2"/>
+<text x="57" y="156" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="white">Личный кабинет</text>
+<text x="752" y="155" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="end" fill="#B5E5D9">01</text>
+<text x="60" y="244" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start" fill="#14324B">Регистрация и вход</text>
+<rect x="60.0" y="280" width="342.0" height="60" rx="10" fill="#086859" stroke="#086859" stroke-width="2"/>
+<text x="231.0" y="319" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="white">Вход</text>
+<rect x="412.0" y="280" width="342.0" height="60" rx="10" fill="#F4F7FA" stroke="#C8D6DF" stroke-width="2"/>
+<text x="583.0" y="319" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#14324B">Регистрация</text>
+<text x="60" y="402" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#425E72">Электронная почта</text>
+<rect x="351.47999999999996" y="363" width="402.52" height="59" rx="7" fill="white" stroke="#8AA1B1" stroke-width="2"/>
+<text x="364.47999999999996" y="402" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#14324B">owner@example.org</text>
+<text x="60" y="485" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#425E72">Пароль</text>
+<rect x="351.47999999999996" y="446" width="402.52" height="59" rx="7" fill="white" stroke="#8AA1B1" stroke-width="2"/>
+<text x="364.47999999999996" y="485" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#14324B">••••••••••••</text>
+<rect x="60.0" y="529" width="342.0" height="60" rx="10" fill="#086859" stroke="#086859" stroke-width="2"/>
+<text x="231.0" y="568" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="white">Войти</text>
+<rect x="412.0" y="529" width="342.0" height="60" rx="10" fill="#F4F7FA" stroke="#C8D6DF" stroke-width="2"/>
+<text x="583.0" y="568" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#14324B">Забыли пароль?</text>
+<rect x="60" y="612" width="694" height="62" rx="9" fill="#EFF5FA" stroke="none" stroke-width="2"/>
+<text x="74" y="652" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#425E72">При регистрации придёт письмо с кодом.</text>
+<rect x="60.0" y="695" width="694.0" height="60" rx="10" fill="#086859" stroke="#086859" stroke-width="2"/>
+<text x="407.0" y="734" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="white">Создать профиль</text>
+<rect x="60" y="778" width="694" height="62" rx="9" fill="#EFF5FA" stroke="none" stroke-width="2"/>
+<text x="74" y="818" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#425E72">После подтверждения вернитесь к входу.</text>
+<rect x="818" y="104" width="750" height="767" rx="19" fill="#FFFFFF" stroke="#C8D6DF" stroke-width="2"/>
+<rect x="818" y="105" width="750" height="77" rx="12" fill="#14324B" stroke="#14324B" stroke-width="2"/>
+<text x="843" y="156" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="white">Подтверждение</text>
+<text x="1538" y="155" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="end" fill="#B5E5D9">02</text>
+<text x="846" y="244" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start" fill="#14324B">Проверка адреса и пароля</text>
+<rect x="846.0" y="280" width="342.0" height="60" rx="10" fill="#086859" stroke="#086859" stroke-width="2"/>
+<text x="1017.0" y="319" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="white">Подтвердить адрес</text>
+<rect x="1198.0" y="280" width="342.0" height="60" rx="10" fill="#F4F7FA" stroke="#C8D6DF" stroke-width="2"/>
+<text x="1369.0" y="319" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#14324B">Восстановить доступ</text>
+<text x="846" y="402" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#425E72">Код из письма</text>
+<rect x="1137.48" y="363" width="402.52" height="59" rx="7" fill="white" stroke="#8AA1B1" stroke-width="2"/>
+<text x="1150.48" y="402" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#14324B">128 640</text>
+<rect x="846" y="446" width="694" height="62" rx="9" fill="#FFF0E8" stroke="none" stroke-width="2"/>
+<text x="860" y="486" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#9E4427">Срок кода истёк. Запросите новый.</text>
+<rect x="846.0" y="529" width="342.0" height="60" rx="10" fill="#086859" stroke="#086859" stroke-width="2"/>
+<text x="1017.0" y="568" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="white">Отправить новый код</text>
+<rect x="1198.0" y="529" width="342.0" height="60" rx="10" fill="#F4F7FA" stroke="#C8D6DF" stroke-width="2"/>
+<text x="1369.0" y="568" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#14324B">Подтвердить</text>
+<rect x="846" y="612" width="694" height="62" rx="9" fill="#EFF5FA" stroke="none" stroke-width="2"/>
+<text x="860" y="652" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#425E72">При восстановлении введите новый пароль.</text>
+<text x="846" y="734" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#425E72">Новый пароль</text>
+<rect x="1137.48" y="695" width="402.52" height="59" rx="7" fill="white" stroke="#8AA1B1" stroke-width="2"/>
+<text x="1150.48" y="734" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#14324B">••••••••••••</text>
+<rect x="846.0" y="778" width="694.0" height="60" rx="10" fill="#086859" stroke="#086859" stroke-width="2"/>
+<text x="1193.0" y="817" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="white">Сменить пароль и выйти на всех устройствах</text>
+<text x="35" y="944" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="start" fill="#425E72">Вход открывает список машин (03). Новый код заменяет прежний. Блокировку снимает только администратор.</text>
+</svg>
