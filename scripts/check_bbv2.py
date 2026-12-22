@@ -190,3 +190,18 @@ for k, row in quality.items():
                                     for end in ("supplier","consumer") if contracts[i][end] in components}
 print("BBV 2 OK", len(components), "children,", len(contracts), "contracts,", len(mapping),
       "directions,", len(steps), "steps,", len(quality), "criteria")
+
+op = contracts["OP33"]
+assert (op["request"], op["response"]) == ("J15", "J16")
+assert "без оплаты и закрытия" in op["postcondition"]
+for k, s in steps.items():
+    used = ids(s, "interfaces")
+    mode = s["op33_mode"]
+    if "OP33" not in used:
+        assert mode == "—"
+    elif k.startswith("S04"):
+        assert mode == "смета" and "OP18" in used
+        assert not used & {"OP19", "OP20", "OP22", "OP31", "OP34"}
+    else:
+        assert k.startswith("S05") and mode == "завершение"
+print("OP33 modes OK")
