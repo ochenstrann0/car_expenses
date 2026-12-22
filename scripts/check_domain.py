@@ -39,7 +39,7 @@ C, A, R, D, X, T, O, E = [table("domain_"+name) for name in (
     "traceability", "operations", "examples")]
 assert len(set(C) | set(A) | set(R) | set(D) | set(X) | set(E)) == sum(map(len, [C,A,R,D,X,E]))
 assert len({r["name"] for r in C.values()}) == len(C) == 16
-assert len({(a["classifier"], a["name"]) for a in A.values()}) == len(A) == 71
+assert len({(a["classifier"], a["name"]) for a in A.values()}) == len(A) == 72
 assert set(C) == union(A,"classifier") and union(C,"terms") == table("glossary").keys()
 assert union(C,"basis") <= table("functions").keys()
 assert union(C,"owner") | union(X,"owner") <= table("bbv2_components").keys()
@@ -47,6 +47,8 @@ assert len(D) == 15 and len(X) == 27
 for a in A.values():
     assert a["multiplicity"] in ("1", "0..1","1..*","0..*")
     assert a["derived"] in ("да","нет")
+assert A["DA072"]["classifier"] == "C07" and A["DA072"]["multiplicity"] == "1"
+assert {k for k,a in A.items() if a["collection"]=="ordered nonunique"} == {"DA036","DA041"}
 assert A["DA031"]["multiplicity"] == "0..1" and A["DA017"]["multiplicity"] == "1"
 assert A["DA011"]["derived"] == A["DA027"]["derived"] == "да"
 assert A["DA055"]["type"] == "Рубли" and A["DA056"]["type"] == "Литры"
@@ -117,7 +119,7 @@ for field, source in [("functions",table("functions")),("blocks",table("bbv2_com
                       ("constraints",D),("relations",R)]:
     assert union(T,field) == source.keys(), (field,source.keys()-union(T,field))
 assert len(union(T,"scenario")) == 7
-print("OK 16 classes, 71 properties, 18 relations, 15 constraints, 27 candidates")
+print("OK 16 classes, 72 properties, 18 relations, 15 constraints, 27 candidates")
 print("OK F14 T15 routes 7 steps 72 BBV2 17 OP37 Q13")
 
 def numbers(values):

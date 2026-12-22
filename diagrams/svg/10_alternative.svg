@@ -114,13 +114,16 @@
 <text x="1725" y="821" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">/Подытог: Рубли</text>
 </g>
 </g>
-<g id="C07"><rect x="2290" y="650" width="380" height="126" fill="#FCFDFE" stroke="#254D70" stroke-width="2"/><rect x="2290" y="650" width="380" height="48" fill="#254D70"/>
+<g id="C07"><rect x="2290" y="650" width="380" height="157" fill="#FCFDFE" stroke="#254D70" stroke-width="2"/><rect x="2290" y="650" width="380" height="48" fill="#254D70"/>
 <text x="2480" y="682" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-style="normal" font-weight="700" fill="white" data-limit="369">Позиция события</text>
+<g id="DA072">
+<text x="2305" y="728" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Номер строки: Номер</text>
+</g>
 <g id="DA030">
-<text x="2305" y="728" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Название: Текст</text>
+<text x="2305" y="759" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Название: Текст</text>
 </g>
 <g id="DA031">
-<text x="2305" y="759" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Оценка: Рубли [0..1]</text>
+<text x="2305" y="790" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Оценка: Рубли [0..1]</text>
 </g>
 </g>
 <g id="C05"><rect x="1710" y="920" width="380" height="157" fill="#FCFDFE" stroke="#254D70" stroke-width="2"/><rect x="1710" y="920" width="380" height="48" fill="#254D70"/>
@@ -238,8 +241,8 @@
 <rect x="2367" y="579" width="226" height="30" fill="white"/>
 <text x="2480" y="601" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="220">включает ↓</text>
 </g>
-<g id="DR08" data-source="C07" data-target="C05"><path stroke="#152C42" stroke-width="2.4" fill="none" d="M2480 776L2480 955L2090 955" />
-<text x="2493" y="800" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">0..*</text>
+<g id="DR08" data-source="C07" data-target="C05"><path stroke="#152C42" stroke-width="2.4" fill="none" d="M2480 807L2480 955L2090 955" />
+<text x="2493" y="831" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">0..*</text>
 <text x="2099" y="981" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">1</text>
 <text x="2285" y="942" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="350">← относится к</text>
 </g>
@@ -292,4 +295,6 @@
 </g>
 <text x="2300" y="1022" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#465C70" data-limit="0">Кратности описывают всю историю.</text>
 <text x="2300" y="1060" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#465C70" data-limit="0">Ограничение активной связи действует на оба конца.</text>
+<text x="1710" y="870" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#465C70" data-limit="0">Строки и состав результата</text>
+<text x="1710" y="899" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#465C70" data-limit="0">{ordered, nonunique}</text>
 </svg>

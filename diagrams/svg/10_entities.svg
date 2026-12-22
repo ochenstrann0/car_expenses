@@ -114,13 +114,16 @@
 <text x="625" y="821" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">/Подытог: Рубли</text>
 </g>
 </g>
-<g id="C07"><rect x="1190" y="650" width="380" height="126" fill="#FCFDFE" stroke="#254D70" stroke-width="2"/><rect x="1190" y="650" width="380" height="48" fill="#254D70"/>
+<g id="C07"><rect x="1190" y="650" width="380" height="157" fill="#FCFDFE" stroke="#254D70" stroke-width="2"/><rect x="1190" y="650" width="380" height="48" fill="#254D70"/>
 <text x="1380" y="682" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-style="normal" font-weight="700" fill="white" data-limit="369">Позиция события</text>
+<g id="DA072">
+<text x="1205" y="728" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Номер строки: Номер</text>
+</g>
 <g id="DA030">
-<text x="1205" y="728" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Название: Текст</text>
+<text x="1205" y="759" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Название: Текст</text>
 </g>
 <g id="DA031">
-<text x="1205" y="759" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Оценка: Рубли [0..1]</text>
+<text x="1205" y="790" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Оценка: Рубли [0..1]</text>
 </g>
 </g>
 <g id="C05"><rect x="610" y="920" width="380" height="157" fill="#FCFDFE" stroke="#254D70" stroke-width="2"/><rect x="610" y="920" width="380" height="48" fill="#254D70"/>
@@ -172,8 +175,8 @@
 <rect x="1267" y="579" width="226" height="30" fill="white"/>
 <text x="1380" y="601" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="220">включает ↓</text>
 </g>
-<g id="DR08" data-source="C07" data-target="C05"><path stroke="#152C42" stroke-width="2.4" fill="none" d="M1380 776L1380 955L990 955" />
-<text x="1393" y="800" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">0..*</text>
+<g id="DR08" data-source="C07" data-target="C05"><path stroke="#152C42" stroke-width="2.4" fill="none" d="M1380 807L1380 955L990 955" />
+<text x="1393" y="831" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">0..*</text>
 <text x="999" y="981" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">1</text>
 <text x="1185" y="942" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="350">← относится к</text>
 </g>
@@ -197,4 +200,6 @@
 <text x="30" y="1048" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#465C70" data-limit="0">[0..1]  можно не указывать</text>
 <text x="1150" y="1010" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#465C70" data-limit="0">Не более одного действующего</text>
 <text x="1150" y="1048" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#465C70" data-limit="0">эпизода у события и у оплаты</text>
+<text x="610" y="870" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#465C70" data-limit="0">Строки и состав результата</text>
+<text x="610" y="899" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#465C70" data-limit="0">{ordered, nonunique}</text>
 </svg>
