@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="990" viewBox="0 0 1600 990"><title>Открытая модель учёта</title><defs><marker id="arrow" markerWidth="16" markerHeight="16" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 1L15 8L0 15Z" fill="#14324B"/></marker><marker id="hollow" markerWidth="22" markerHeight="22" refX="21" refY="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 2L21 11L1 20Z" stroke="#14324B" fill="white" stroke-width="2"/></marker></defs>
+<rect x="0" y="0" width="1600" height="990" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="35" y="55" font-family="Arial, sans-serif" font-size="38" font-weight="700" text-anchor="start" fill="#14324B">Два счёта в разных единицах</text>
+<text x="35" y="98" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="start" fill="#425E72">Направление к счёту увеличивает признанный итог. Обратная стрелка снимает вклад.</text>
+<rect x="26" y="133" width="1548" height="312" rx="20" fill="#F5F8FB" stroke="none" stroke-width="2"/>
+<text x="58" y="182" font-family="Arial, sans-serif" font-size="32" font-weight="700" text-anchor="start" fill="#086859">Рубли</text>
+<circle cx="181" cy="291" r="33" fill="white" stroke="#14324B" stroke-width="3"/>
+<circle cx="181" cy="291" r="23" fill="#14324B" stroke="#14324B" stroke-width="3"/>
+<text x="181" y="370" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#14324B">Внешний мир</text>
+<rect x="954" y="210" width="575" height="162" rx="81" fill="#E6F3F0" stroke="#086859" stroke-width="2"/>
+<text x="1241" y="283" font-family="Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#086859">Оплаченные затраты</text>
+<text x="1241" y="323" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle" fill="#14324B">(автомобиль, категория)</text>
+<text x="580" y="227" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#14324B">Регистрация оплаты или увеличение суммы</text>
+<path d="M202 266L958 266" stroke="#14324B" stroke-width="3"  marker-end="url(#arrow)"/>
+<path d="M958 317L203 317" stroke="#14324B" stroke-width="3"  marker-end="url(#arrow)"/>
+<text x="580" y="363" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#9E4427">Снижение суммы или аннулирование</text>
+<text x="1020" y="420" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="middle" fill="#425E72">ТО   +3 500 ₽ за работу   /   +2 700 ₽ за материалы</text>
+<rect x="26" y="477" width="1548" height="312" rx="20" fill="#F5F8FB" stroke="none" stroke-width="2"/>
+<text x="58" y="526" font-family="Arial, sans-serif" font-size="32" font-weight="700" text-anchor="start" fill="#086859">Литры</text>
+<circle cx="181" cy="635" r="33" fill="white" stroke="#14324B" stroke-width="3"/>
+<circle cx="181" cy="635" r="23" fill="#14324B" stroke="#14324B" stroke-width="3"/>
+<text x="181" y="714" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#14324B">Внешний мир</text>
+<rect x="954" y="554" width="575" height="162" rx="81" fill="#E6F3F0" stroke="#086859" stroke-width="2"/>
+<text x="1241" y="627" font-family="Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#086859">Приобретённое топливо</text>
+<text x="1241" y="667" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle" fill="#14324B">(автомобиль, топливо)</text>
+<text x="580" y="571" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#14324B">Покупка или увеличение объёма</text>
+<path d="M202 610L958 610" stroke="#14324B" stroke-width="3"  marker-end="url(#arrow)"/>
+<path d="M958 661L203 661" stroke="#14324B" stroke-width="3"  marker-end="url(#arrow)"/>
+<text x="580" y="707" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#9E4427">Уменьшение объёма или аннулирование</text>
+<text x="1020" y="764" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="middle" fill="#425E72">Заправка   +40 л      Исправление до 50 л   +10 л</text>
+<text x="40" y="869" font-family="Arial, sans-serif" font-size="29" font-weight="700" text-anchor="start" fill="#14324B">Перенос между разрезами</text>
+<text x="40" y="916" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="start" fill="#14324B">Снять прежний вклад по старой категории и дате. Признать его в новом разрезе той же единицы.</text>
+<text x="40" y="959" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#425E72">При смене месяца меняется дата учёта. У топливной строки переносятся и рубли, и литры.</text>
+</svg>
