@@ -169,7 +169,7 @@
 <rect x="600" y="912" width="392" height="139" fill="#fafbfc" stroke="#7991a7" stroke-width="1.5"/><path d="M600 964h392" stroke="#7991a7"/>
 <rect x="1180" y="912" width="392" height="139" fill="#fafbfc" stroke="#7991a7" stroke-width="1.5"/><path d="M1180 964h392" stroke="#7991a7"/>
 <text x="30" y="950" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#465C70" data-limit="0">«enumeration»  Роль</text>
-<text x="30" y="990" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#465C70" data-limit="0">Владелец · Администратор</text>
+<text x="30" y="990" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#465C70" data-limit="0">Автовладелец · Администратор</text>
 <text x="610" y="950" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#465C70" data-limit="0">«enumeration»  Стадия</text>
 <text x="610" y="990" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#465C70" data-limit="0">Открыто · Завершено · Отменено</text>
 <text x="1190" y="950" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#465C70" data-limit="0">«enumeration»  Исход</text>
