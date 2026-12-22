@@ -1,0 +1,295 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3300" height="1120" viewBox="0 0 3300 1120"><title>Общая модель расходов, планов и напоминаний</title>
+  <defs>
+   <marker id="whole" viewBox="0 0 30 18" refX="0" refY="9" markerWidth="30" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto"><path fill="#152C42" d="M0 9L15 0L30 9L15 18Z"/></marker>
+   <marker id="base" viewBox="0 0 26 26" refX="25" refY="13" markerWidth="26" markerHeight="26" markerUnits="userSpaceOnUse" orient="auto"><path fill="white" stroke="#152C42" stroke-width="2" d="M1 1L25 13L1 25Z"/></marker>
+  </defs><rect width="100%" height="100%" fill="white"/>
+<text x="30" y="46" text-anchor="start" font-family="Arial, sans-serif" font-size="34" font-style="normal" font-weight="700" fill="#152C42" data-limit="0">Общая модель расходов, планов и напоминаний</text>
+<text x="3270" y="44" text-anchor="end" font-family="Arial, sans-serif" font-size="23" font-style="normal" font-weight="700" fill="#934623" data-limit="0">Эскиз Б   /   Все классы на одном поле</text>
+<path d="M30 70H3270" stroke="#B5C4D0" stroke-width="2"/>
+<g id="C01"><rect x="1130" y="96" width="380" height="157" fill="#FCFDFE" stroke="#254D70" stroke-width="2"/><rect x="1130" y="96" width="380" height="48" fill="#254D70"/>
+<text x="1320" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-style="normal" font-weight="700" fill="white" data-limit="369">Пользователь</text>
+<g id="DA001">
+<text x="1145" y="174" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Адрес: Текст</text>
+</g>
+<g id="DA002">
+<text x="1145" y="205" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Подтверждён: ДаНет</text>
+</g>
+<g id="DA003">
+<text x="1145" y="236" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Роли: Роль [1..*]</text>
+</g>
+</g>
+<g id="C02"><rect x="1710" y="96" width="380" height="157" fill="#FCFDFE" stroke="#254D70" stroke-width="2"/><rect x="1710" y="96" width="380" height="48" fill="#254D70"/>
+<text x="1900" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-style="normal" font-weight="700" fill="white" data-limit="369">Автомобиль</text>
+<g id="DA007">
+<text x="1725" y="174" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Название: Текст</text>
+</g>
+<g id="DA008">
+<text x="1725" y="205" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">В архиве: ДаНет</text>
+</g>
+<g id="DA009">
+<text x="1725" y="236" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Версия: Номер</text>
+</g>
+</g>
+<g id="C16"><rect x="2290" y="96" width="380" height="126" fill="#FCFDFE" stroke="#254D70" stroke-width="2"/><rect x="2290" y="96" width="380" height="48" fill="#254D70"/>
+<text x="2480" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-style="normal" font-weight="700" fill="white" data-limit="369">Месячный бюджет</text>
+<g id="DA070">
+<text x="2305" y="174" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Месяц: ГодМесяц</text>
+</g>
+<g id="DA071">
+<text x="2305" y="205" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Лимит: Рубли</text>
+</g>
+</g>
+<g id="C03"><rect x="1130" y="352" width="380" height="188" fill="#FCFDFE" stroke="#254D70" stroke-width="2"/><rect x="1130" y="352" width="380" height="48" fill="#254D70"/>
+<text x="1320" y="384" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-style="normal" font-weight="700" fill="white" data-limit="369">Расход</text>
+<g id="DA010">
+<text x="1145" y="430" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Дата оплаты: Дата</text>
+</g>
+<g id="DA011">
+<text x="1145" y="461" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">/Сумма: Рубли</text>
+</g>
+<g id="DA012">
+<text x="1145" y="492" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Аннулирован: ДаНет</text>
+</g>
+<g id="DA014">
+<text x="1145" y="523" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Версия: Номер</text>
+</g>
+</g>
+<g id="C08"><rect x="1710" y="352" width="380" height="188" fill="#FCFDFE" stroke="#804025" stroke-width="2"/><rect x="1710" y="352" width="380" height="48" fill="#804025"/>
+<text x="1900" y="384" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-style="normal" font-weight="700" fill="white" data-limit="369">Выполнение</text>
+<g id="DA032">
+<text x="1725" y="430" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Эпизод: Номер</text>
+</g>
+<g id="DA035">
+<text x="1725" y="461" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Дата работ: Дата [0..1]</text>
+</g>
+<g id="DA036">
+<text x="1725" y="492" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Состав: СтрокаИтога [1..*]</text>
+</g>
+<g id="DA040">
+<text x="1725" y="523" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">/Действует: ДаНет</text>
+</g>
+</g>
+<g id="C06"><rect x="2290" y="352" width="380" height="188" fill="#FCFDFE" stroke="#254D70" stroke-width="2"/><rect x="2290" y="352" width="380" height="48" fill="#254D70"/>
+<text x="2480" y="384" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-style="normal" font-weight="700" fill="white" data-limit="369">Плановое событие</text>
+<g id="DA023">
+<text x="2305" y="430" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Название: Текст</text>
+</g>
+<g id="DA024">
+<text x="2305" y="461" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Плановая дата: Дата</text>
+</g>
+<g id="DA025">
+<text x="2305" y="492" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Состояние: Стадия</text>
+</g>
+<g id="DA027">
+<text x="2305" y="523" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">/Полнота: ДаНет</text>
+</g>
+</g>
+<g id="C04"><rect x="1130" y="650" width="380" height="188" fill="#FCFDFE" stroke="#254D70" stroke-width="2"/><rect x="1130" y="650" width="380" height="48" fill="#254D70"/>
+<text x="1320" y="682" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-style="normal" font-weight="700" fill="white" data-limit="369">Позиция расхода</text>
+<g id="DA016">
+<text x="1145" y="728" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Название: Текст</text>
+</g>
+<g id="DA017">
+<text x="1145" y="759" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Сумма: Рубли</text>
+</g>
+<g id="DA018">
+<text x="1145" y="790" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Объём: Литры [0..1]</text>
+</g>
+<g id="DA019">
+<text x="1145" y="821" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">В составе: ДаНет</text>
+</g>
+</g>
+<g id="C09"><rect x="1710" y="650" width="380" height="188" fill="#FCFDFE" stroke="#804025" stroke-width="2"/><rect x="1710" y="650" width="380" height="48" fill="#804025"/>
+<text x="1900" y="682" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-style="normal" font-weight="700" fill="white" data-limit="369">Сохранённая смета</text>
+<g id="DA041">
+<text x="1725" y="728" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Строки: СтрокаСметы [1..*]</text>
+</g>
+<g id="DA042">
+<text x="1725" y="759" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Версия плана: Номер</text>
+</g>
+<g id="DA043">
+<text x="1725" y="790" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">/Полнота: ДаНет</text>
+</g>
+<g id="DA044">
+<text x="1725" y="821" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">/Подытог: Рубли</text>
+</g>
+</g>
+<g id="C07"><rect x="2290" y="650" width="380" height="126" fill="#FCFDFE" stroke="#254D70" stroke-width="2"/><rect x="2290" y="650" width="380" height="48" fill="#254D70"/>
+<text x="2480" y="682" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-style="normal" font-weight="700" fill="white" data-limit="369">Позиция события</text>
+<g id="DA030">
+<text x="2305" y="728" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Название: Текст</text>
+</g>
+<g id="DA031">
+<text x="2305" y="759" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Оценка: Рубли [0..1]</text>
+</g>
+</g>
+<g id="C05"><rect x="1710" y="920" width="380" height="157" fill="#FCFDFE" stroke="#254D70" stroke-width="2"/><rect x="1710" y="920" width="380" height="48" fill="#254D70"/>
+<text x="1900" y="952" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-style="normal" font-weight="700" fill="white" data-limit="369">Категория затрат</text>
+<g id="DA020">
+<text x="1725" y="998" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Код: Код</text>
+</g>
+<g id="DA021">
+<text x="1725" y="1029" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Название: Текст</text>
+</g>
+<g id="DA022">
+<text x="1725" y="1060" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Топливо: ДаНет</text>
+</g>
+</g>
+<g id="C10"><rect x="550" y="352" width="380" height="188" fill="#FCFDFE" stroke="#254D70" stroke-width="2"/><rect x="550" y="352" width="380" height="48" fill="#254D70"/>
+<text x="740" y="384" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-style="normal" font-weight="700" fill="white" data-limit="369">Изменение расхода</text>
+<g id="DA045">
+<text x="565" y="430" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Версия: Номер</text>
+</g>
+<g id="DA046">
+<text x="565" y="461" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Вид: Действие</text>
+</g>
+<g id="DA047">
+<text x="565" y="492" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Когда: Момент</text>
+</g>
+<g id="DA048">
+<text x="565" y="523" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Причина: Текст [0..1]</text>
+</g>
+</g>
+<g id="C11"><rect x="550" y="650" width="380" height="157" fill="#FCFDFE" stroke="#254D70" stroke-width="2"/><rect x="550" y="650" width="380" height="48" fill="#254D70"/>
+<text x="740" y="682" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-style="italic" font-weight="700" fill="white" data-limit="369">Движение {abstract}</text>
+<g id="DA052">
+<text x="565" y="728" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Дата учёта: Дата</text>
+</g>
+<g id="DA053">
+<text x="565" y="759" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Номер строки: Номер</text>
+</g>
+<g id="DA054">
+<text x="565" y="790" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Номер вклада: Номер</text>
+</g>
+</g>
+<g id="C12"><rect x="30" y="523" width="380" height="95" fill="#FCFDFE" stroke="#254D70" stroke-width="2"/><rect x="30" y="523" width="380" height="48" fill="#254D70"/>
+<text x="220" y="555" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-style="normal" font-weight="700" fill="white" data-limit="369">Денежное движение</text>
+<g id="DA055">
+<text x="45" y="601" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Изменение: Рубли</text>
+</g>
+</g>
+<g id="C13"><rect x="30" y="824" width="380" height="95" fill="#FCFDFE" stroke="#254D70" stroke-width="2"/><rect x="30" y="824" width="380" height="48" fill="#254D70"/>
+<text x="220" y="856" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-style="normal" font-weight="700" fill="white" data-limit="369">Количественное движение</text>
+<g id="DA056">
+<text x="45" y="902" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Изменение: Литры</text>
+</g>
+</g>
+<g id="C14"><rect x="2890" y="352" width="380" height="188" fill="#FCFDFE" stroke="#254D70" stroke-width="2"/><rect x="2890" y="352" width="380" height="48" fill="#254D70"/>
+<text x="3080" y="384" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-style="normal" font-weight="700" fill="white" data-limit="369">Напоминание</text>
+<g id="DA058">
+<text x="2905" y="430" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Дней до: Целое</text>
+</g>
+<g id="DA059">
+<text x="2905" y="461" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Зона: Текст</text>
+</g>
+<g id="DA060">
+<text x="2905" y="492" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Почта: ДаНет</text>
+</g>
+<g id="DA061">
+<text x="2905" y="523" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Версия срока: Номер</text>
+</g>
+</g>
+<g id="C15"><rect x="2890" y="650" width="380" height="157" fill="#FCFDFE" stroke="#254D70" stroke-width="2"/><rect x="2890" y="650" width="380" height="48" fill="#254D70"/>
+<text x="3080" y="682" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-style="normal" font-weight="700" fill="white" data-limit="369">Отправка</text>
+<g id="DA064">
+<text x="2905" y="728" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Запрос: Код</text>
+</g>
+<g id="DA066">
+<text x="2905" y="759" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Срок: Момент</text>
+</g>
+<g id="DA068">
+<text x="2905" y="790" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="354">Состояние: Исход</text>
+</g>
+</g>
+<g id="DR01" data-source="C01" data-target="C02"><path stroke="#152C42" stroke-width="2.4" fill="none" d="M1510 171L1710 171" />
+<text x="1519" y="197" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">1</text>
+<text x="1701" y="197" text-anchor="end" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">0..*</text>
+<text x="1610" y="157" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="194">владеет →</text>
+</g>
+<g id="DR02" data-source="C02" data-target="C03"><path stroke="#152C42" stroke-width="2.4" fill="none" d="M1804 253L1804 301L1320 301L1320 352" />
+<text x="1817" y="277" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">1</text>
+<text x="1333" y="342" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">0..*</text>
+<text x="1562" y="289" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="350">← имеет расходы</text>
+</g>
+<g id="DR03" data-source="C02" data-target="C06"><path stroke="#152C42" stroke-width="2.4" fill="none" d="M1996 253L1996 301L2480 301L2480 352" />
+<text x="2009" y="277" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">1</text>
+<text x="2493" y="342" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">0..*</text>
+<text x="2238" y="289" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="350">имеет планы →</text>
+</g>
+<g id="DR04" data-source="C02" data-target="C16"><path stroke="#152C42" stroke-width="2.4" fill="none" d="M2090 171L2290 171" />
+<text x="2099" y="197" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">1</text>
+<text x="2281" y="197" text-anchor="end" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">0..*</text>
+<text x="2190" y="157" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="194">имеет лимиты →</text>
+</g>
+<g id="DR05" data-source="C03" data-target="C04"><path stroke="#152C42" stroke-width="2.4" fill="none" d="M1320 540L1320 650" marker-start="url(#whole)"/>
+<text x="1333" y="564" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">1</text>
+<text x="1333" y="640" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">1..*</text>
+<rect x="1207" y="579" width="226" height="30" fill="white"/>
+<text x="1320" y="601" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="220">включает ↓</text>
+</g>
+<g id="DR06" data-source="C04" data-target="C05"><path stroke="#152C42" stroke-width="2.4" fill="none" d="M1320 838L1320 955L1710 955" />
+<text x="1333" y="862" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">0..*</text>
+<text x="1701" y="981" text-anchor="end" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">1</text>
+<text x="1517" y="942" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="350">относится к →</text>
+</g>
+<g id="DR07" data-source="C06" data-target="C07"><path stroke="#152C42" stroke-width="2.4" fill="none" d="M2480 540L2480 650" marker-start="url(#whole)"/>
+<text x="2493" y="564" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">1</text>
+<text x="2493" y="640" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">1..*</text>
+<rect x="2367" y="579" width="226" height="30" fill="white"/>
+<text x="2480" y="601" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="220">включает ↓</text>
+</g>
+<g id="DR08" data-source="C07" data-target="C05"><path stroke="#152C42" stroke-width="2.4" fill="none" d="M2480 776L2480 955L2090 955" />
+<text x="2493" y="800" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">0..*</text>
+<text x="2099" y="981" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">1</text>
+<text x="2285" y="942" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="350">← относится к</text>
+</g>
+<g id="DR09" data-source="C06" data-target="C08"><path stroke="#152C42" stroke-width="2.4" fill="none" d="M2290 439L2090 439" />
+<text x="2281" y="465" text-anchor="end" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">1</text>
+<text x="2099" y="465" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">0..*</text>
+<text x="2190" y="425" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="194">← имеет эпизоды</text>
+</g>
+<g id="DR10" data-source="C08" data-target="C03"><path stroke="#152C42" stroke-width="2.4" fill="none" d="M1710 439L1510 439" />
+<text x="1701" y="465" text-anchor="end" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">0..*</text>
+<text x="1519" y="465" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">1</text>
+<text x="1610" y="425" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="194">← опирается на</text>
+</g>
+<g id="DR11" data-source="C08" data-target="C09"><path stroke="#152C42" stroke-width="2.4" fill="none" d="M1900 540L1900 650" marker-start="url(#whole)"/>
+<text x="1913" y="564" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">1</text>
+<text x="1913" y="640" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">1</text>
+<rect x="1787" y="579" width="226" height="30" fill="white"/>
+<text x="1900" y="601" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="220">фиксирует ↓</text>
+</g>
+<g id="DR12" data-source="C03" data-target="C10"><path stroke="#152C42" stroke-width="2.4" fill="none" d="M1130 439L930 439" marker-start="url(#whole)"/>
+<text x="1092" y="465" text-anchor="end" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">1</text>
+<text x="939" y="465" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">1..*</text>
+<text x="1030" y="425" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="194">← сохраняет</text>
+</g>
+<g id="DR13" data-source="C10" data-target="C11"><path stroke="#152C42" stroke-width="2.4" fill="none" d="M740 540L740 650" marker-start="url(#whole)"/>
+<text x="753" y="564" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">1</text>
+<text x="753" y="640" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">0..*</text>
+<rect x="627" y="579" width="226" height="30" fill="white"/>
+<text x="740" y="601" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="220">порождает ↓</text>
+</g>
+<g id="DR14" data-source="C11" data-target="C05"><path stroke="#152C42" stroke-width="2.4" fill="none" d="M740 807L740 1033L1710 1033" />
+<text x="753" y="831" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">0..*</text>
+<text x="1701" y="1059" text-anchor="end" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">1</text>
+<text x="1240" y="1020" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="350">учитывается по →</text>
+</g>
+<g id="DR15" data-source="C12" data-target="C11"><path stroke="#152C42" stroke-width="2.4" fill="none" d="M410 570L480 570L480 692L550 692" marker-end="url(#base)"/>
+</g>
+<g id="DR16" data-source="C13" data-target="C11"><path stroke="#152C42" stroke-width="2.4" fill="none" d="M410 868L480 868L480 763L550 763" marker-end="url(#base)"/>
+</g>
+<g id="DR17" data-source="C06" data-target="C14"><path stroke="#152C42" stroke-width="2.4" fill="none" d="M2670 439L2890 439" marker-start="url(#whole)"/>
+<text x="2708" y="465" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">1</text>
+<text x="2881" y="465" text-anchor="end" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">0..1</text>
+<text x="2780" y="425" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="214">имеет настройку →</text>
+</g>
+<g id="DR18" data-source="C14" data-target="C15"><path stroke="#152C42" stroke-width="2.4" fill="none" d="M3080 540L3080 650" marker-start="url(#whole)"/>
+<text x="3093" y="564" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">1</text>
+<text x="3093" y="640" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="700" fill="#934623" data-limit="0">0..*</text>
+<rect x="2967" y="579" width="226" height="30" fill="white"/>
+<text x="3080" y="601" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#152C42" data-limit="220">имеет отправки ↓</text>
+</g>
+<text x="2300" y="1022" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#465C70" data-limit="0">Кратности описывают всю историю.</text>
+<text x="2300" y="1060" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-style="normal" font-weight="400" fill="#465C70" data-limit="0">Ограничение активной связи действует на оба конца.</text>
+</svg>
