@@ -195,5 +195,5 @@
 <text x="1250" y="620" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#152935">I22 ↓</text>
 </g>
 <text x="24" y="901" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#152935">Справа внутри SYS</text>
-<text x="211" y="901" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#152935">I17–I18 — оплата и связь · I15–I16 — допуск сводки · I21–I22 — открытый план. Контракты X, I и IF приведены в реестре.</text>
+<text x="211" y="901" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#152935">I17–I18 — оплата и связь · I15–I16 — допуск сводки · I21–I22 — открытый план. IF — интерфейс поставщика.</text>
 </svg>
