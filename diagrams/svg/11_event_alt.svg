@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1030" viewBox="0 0 1600 1030" role="img"><title>Плановое событие</title>
+ <defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="22" markerHeight="22" refX="19" refY="11" orient="auto" viewBox="0 0 22 22"><path d="M2 2L19 11L2 20" fill="none" stroke="#152C42" stroke-width="3"/></marker></defs>
+ <rect width="1600" height="1030" fill="white"/><path d="M36 71H1564 M36 916H1564" stroke="#bbc9d3" stroke-width="2"/>
+<text x="38" y="48" text-anchor="start" fill="#152C42" font-family="Arial, sans-serif" font-size="36" font-weight="700">Плановое событие</text>
+<text x="1562" y="45" text-anchor="end" fill="#853F23" font-family="Arial, sans-serif" font-size="23" font-weight="700">Эскиз Б   /   11.1   /   Планирование и завершение</text>
+<g id="ST01"><rect x="90" y="214" width="648" height="233" rx="28" fill="#edf5fb" stroke="#254D70" stroke-width="3"/>
+<text x="414" y="259" text-anchor="middle" fill="#254D70" font-family="Arial, sans-serif" font-size="27" font-weight="700">Открыто</text>
+<path d="M90 282h648" stroke="#254D70" stroke-width="1.8"/>
+<text x="115" y="323" text-anchor="start" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="400">Правка [есть позиции] / обновить смету</text>
+<text x="115" y="372" text-anchor="start" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="400">Перенос / пересчитать срок</text>
+<text x="115" y="421" text-anchor="start" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="400">Настройка / изменить подсказку</text>
+</g>
+<g id="ST02"><rect x="90" y="712" width="1400" height="161" rx="28" fill="#edf5fb" stroke="#254D70" stroke-width="3"/>
+<text x="790" y="757" text-anchor="middle" fill="#254D70" font-family="Arial, sans-serif" font-size="27" font-weight="700">Завершено</text>
+<path d="M90 780h1400" stroke="#254D70" stroke-width="1.8"/>
+<text x="115" y="826" text-anchor="start" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="400">Правка [связь действует] / уточнить факт и оплату без изменения снимка</text>
+</g>
+<g id="ST03"><rect x="1150" y="265" width="366" height="114" rx="28" fill="#fff5ee" stroke="#853F23" stroke-width="3"/>
+<text x="1333" y="331" text-anchor="middle" fill="#853F23" font-family="Arial, sans-serif" font-size="27" font-weight="700">Отменено</text>
+</g>
+<circle cx="218" cy="108" r="13" fill="#152C42"/>
+<path data-steps="1" d="M218 121L218 214" stroke="#152C42" stroke-width="2.7" fill="none" marker-end="url(#arrow)"/>
+<text x="393" y="169" text-anchor="middle" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="400">/ открыть план</text>
+<path data-steps="7" d="M738 321L1150 321" stroke="#152C42" stroke-width="2.7" fill="none" marker-end="url(#arrow)"/>
+<text x="944" y="250" text-anchor="middle" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="700">Отменить</text>
+<text x="944" y="280" text-anchor="middle" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">/ снять срок</text>
+<path data-steps="8" d="M151 447L151 712" stroke="#152C42" stroke-width="2.7" fill="none" marker-end="url(#arrow)"/>
+<text x="264" y="548" text-anchor="middle" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="700">Новая оплата</text>
+<text x="264" y="578" text-anchor="middle" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">/ создать расход</text>
+<path data-steps="9" d="M505 447L505 712" stroke="#152C42" stroke-width="2.7" fill="none" marker-end="url(#arrow)"/>
+<text x="633" y="548" text-anchor="middle" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="700">Выбор оплаты</text>
+<text x="633" y="578" text-anchor="middle" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">/ создать связь</text>
+<path data-steps="11" d="M969 712L969 477L705 477L705 447" stroke="#152C42" stroke-width="2.7" fill="none" marker-end="url(#arrow)"/>
+<text x="1115" y="545" text-anchor="middle" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="700">Снятие связи</text>
+<text x="1115" y="575" text-anchor="middle" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">/ вернуть план</text>
+<path data-steps="12" d="M1440 712L1440 425L738 425" stroke="#152C42" stroke-width="2.7" fill="none" marker-end="url(#arrow)"/>
+<text x="1230" y="646" text-anchor="middle" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="700">Аннулирование</text>
+<text x="1230" y="676" text-anchor="middle" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">/ снять вклад и открыть план</text>
+<text x="38" y="958" text-anchor="start" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">На каждое завершение — новый эпизод и неизменная смета. Повтор того же подтверждения возвращает прежний результат.</text>
+<text x="38" y="994" text-anchor="start" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">Просрочка вычисляется по дате. Из отменённого состояния в MVP переходов нет.</text>
+</svg>

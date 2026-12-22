@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1030" viewBox="0 0 1600 1030" role="img"><title>Отправка напоминания</title>
+ <defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="22" markerHeight="22" refX="19" refY="11" orient="auto" viewBox="0 0 22 22"><path d="M2 2L19 11L2 20" fill="none" stroke="#152C42" stroke-width="3"/></marker></defs>
+ <rect width="1600" height="1030" fill="white"/><path d="M36 71H1564 M36 916H1564" stroke="#bbc9d3" stroke-width="2"/>
+<text x="38" y="48" text-anchor="start" fill="#152C42" font-family="Arial, sans-serif" font-size="36" font-weight="700">Отправка напоминания</text>
+<text x="1562" y="45" text-anchor="end" fill="#853F23" font-family="Arial, sans-serif" font-size="23" font-weight="700">11.3   /   Наблюдаемый исход</text>
+<rect id="pending" x="42" y="169" width="982" height="714" rx="28" fill="#f2f6fa" stroke="#69849a" stroke-width="2"/>
+<text x="996" y="210" text-anchor="end" fill="#465C70" font-family="Arial, sans-serif" font-size="23" font-weight="700">Ожидание результата</text>
+<rect id="unconfirmed" x="76" y="277" width="902" height="252" rx="28" fill="#fff" stroke="#69849a" stroke-width="2"/>
+<text x="950" y="318" text-anchor="end" fill="#465C70" font-family="Arial, sans-serif" font-size="23" font-weight="700">Нет подтверждения приёма</text>
+<g id="ST06"><rect x="102" y="392" width="298" height="94" rx="28" fill="#edf5fb" stroke="#254D70" stroke-width="3"/>
+<text x="251" y="448" text-anchor="middle" fill="#254D70" font-family="Arial, sans-serif" font-size="27" font-weight="700">Начата</text>
+</g>
+<g id="ST07"><rect x="641" y="392" width="298" height="94" rx="28" fill="#fff5ee" stroke="#853F23" stroke-width="3"/>
+<text x="790" y="448" text-anchor="middle" fill="#853F23" font-family="Arial, sans-serif" font-size="27" font-weight="700">Неизвестен</text>
+</g>
+<g id="ST08"><rect x="82" y="723" width="320" height="100" rx="28" fill="#edf5fb" stroke="#254D70" stroke-width="3"/>
+<text x="242" y="782" text-anchor="middle" fill="#254D70" font-family="Arial, sans-serif" font-size="27" font-weight="700">Принята</text>
+</g>
+<g id="ST09"><rect x="640" y="723" width="320" height="100" rx="28" fill="#edf5fb" stroke="#254D70" stroke-width="3"/>
+<text x="800" y="782" text-anchor="middle" fill="#254D70" font-family="Arial, sans-serif" font-size="27" font-weight="700">Отправлена</text>
+</g>
+<g id="ST10"><rect x="1200" y="735" width="356" height="100" rx="28" fill="#edf5fb" stroke="#254D70" stroke-width="3"/>
+<text x="1378" y="794" text-anchor="middle" fill="#254D70" font-family="Arial, sans-serif" font-size="27" font-weight="700">Доставлена</text>
+</g>
+<g id="ST11"><rect x="1200" y="394" width="356" height="100" rx="28" fill="#fff5ee" stroke="#853F23" stroke-width="3"/>
+<text x="1378" y="453" text-anchor="middle" fill="#853F23" font-family="Arial, sans-serif" font-size="27" font-weight="700">Ошибка</text>
+</g>
+<circle cx="97" cy="107" r="13" fill="#152C42"/>
+<circle cx="115" cy="239" r="13" fill="#152C42"/>
+<circle cx="146" cy="323" r="13" fill="#152C42"/>
+<path data-steps="root" d="M97 120L97 169" stroke="#152C42" stroke-width="2.7" fill="none" marker-end="url(#arrow)"/>
+<path data-steps="nested" d="M115 252L115 277" stroke="#152C42" stroke-width="2.7" fill="none" marker-end="url(#arrow)"/>
+<path data-steps="23" d="M146 336L146 392" stroke="#152C42" stroke-width="2.7" fill="none" marker-end="url(#arrow)"/>
+<text x="256" y="364" text-anchor="middle" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="400">/ сохранить ID</text>
+<path data-steps="25" d="M400 437L641 437" stroke="#152C42" stroke-width="2.7" fill="none" marker-end="url(#arrow)"/>
+<text x="520" y="374" text-anchor="middle" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="700">Нет ответа</text>
+<text x="520" y="404" text-anchor="middle" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">/ сохранить ID</text>
+<path data-steps="26 27" d="M240 529L240 723" stroke="#152C42" stroke-width="2.7" fill="none" marker-end="url(#arrow)"/>
+<text x="377" y="594" text-anchor="middle" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="700">Подтверждён приём</text>
+<text x="377" y="624" text-anchor="middle" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">/ отметить приём</text>
+<path data-steps="28 29" d="M803 529L803 723" stroke="#152C42" stroke-width="2.7" fill="none" marker-end="url(#arrow)"/>
+<text x="672" y="626" text-anchor="middle" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="700">Отправлено</text>
+<text x="672" y="656" text-anchor="middle" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">/ уточнить стадию</text>
+<path data-steps="30" d="M402 773L640 773" stroke="#152C42" stroke-width="2.7" fill="none" marker-end="url(#arrow)"/>
+<text x="521" y="704" text-anchor="middle" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="700">Отправлено</text>
+<text x="521" y="734" text-anchor="middle" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">/ обновить</text>
+<path data-steps="31 32 33 34" d="M1024 785L1200 785" stroke="#152C42" stroke-width="2.7" fill="none" marker-end="url(#arrow)"/>
+<text x="1112" y="714" text-anchor="middle" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="700">Доставка</text>
+<text x="1112" y="744" text-anchor="middle" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">/ учесть</text>
+<path data-steps="35 36 37 38" d="M1024 443L1200 443" stroke="#152C42" stroke-width="2.7" fill="none" marker-end="url(#arrow)"/>
+<text x="1112" y="381" text-anchor="middle" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="700">Отказ</text>
+<text x="1112" y="411" text-anchor="middle" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">/ учесть</text>
+<path data-steps="39" d="M1378 394L1378 133L367 133L367 392" stroke="#152C42" stroke-width="2.7" fill="none" marker-end="url(#arrow)"/>
+<text x="868" y="112" text-anchor="middle" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="700">Повтор [передачи точно не было, срок актуален] / тот же ID</text>
+<text x="38" y="958" text-anchor="start" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">Запрос к A03 следует за фиксацией попытки. При неизвестном результате возможна только сверка по тому же ID.</text>
+<text x="38" y="994" text-anchor="start" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">Переход с границы рамки относится ко всем вложенным состояниям. Доставка не подтверждает прочтение.</text>
+</svg>

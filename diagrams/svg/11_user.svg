@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1030" viewBox="0 0 1600 1030" role="img"><title>Пользователь</title>
+ <defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="22" markerHeight="22" refX="19" refY="11" orient="auto" viewBox="0 0 22 22"><path d="M2 2L19 11L2 20" fill="none" stroke="#152C42" stroke-width="3"/></marker></defs>
+ <rect width="1600" height="1030" fill="white"/><path d="M36 71H1564 M36 916H1564" stroke="#bbc9d3" stroke-width="2"/>
+<text x="38" y="48" text-anchor="start" fill="#152C42" font-family="Arial, sans-serif" font-size="36" font-weight="700">Пользователь</text>
+<text x="1562" y="45" text-anchor="end" fill="#853F23" font-family="Arial, sans-serif" font-size="23" font-weight="700">11.4   /   Адрес и блокировка</text>
+<g id="ST12"><rect x="55" y="207" width="510" height="170" rx="28" fill="#edf5fb" stroke="#254D70" stroke-width="3"/>
+<text x="310" y="252" text-anchor="middle" fill="#254D70" font-family="Arial, sans-serif" font-size="27" font-weight="700">Адрес не подтверждён</text>
+<path d="M55 275h510" stroke="#254D70" stroke-width="1.8"/>
+<text x="80" y="321" text-anchor="start" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="400">Новый код / отозвать прежний</text>
+</g>
+<g id="ST13"><rect x="1035" y="207" width="510" height="170" rx="28" fill="#edf5fb" stroke="#254D70" stroke-width="3"/>
+<text x="1290" y="252" text-anchor="middle" fill="#254D70" font-family="Arial, sans-serif" font-size="27" font-weight="700">Адрес подтверждён</text>
+<path d="M1035 275h510" stroke="#254D70" stroke-width="1.8"/>
+<text x="1060" y="312" text-anchor="start" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="400">Вход [допуск] / открыть сеанс</text>
+<text x="1060" y="354" text-anchor="start" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="400">Выход / завершить сеанс</text>
+</g>
+<g id="ST14"><rect x="55" y="710" width="510" height="144" rx="28" fill="#fff5ee" stroke="#853F23" stroke-width="3"/>
+<text x="310" y="791" text-anchor="middle" fill="#853F23" font-family="Arial, sans-serif" font-size="27" font-weight="700">Блокировка, адрес не проверен</text>
+</g>
+<g id="ST15"><rect x="1035" y="710" width="510" height="144" rx="28" fill="#fff5ee" stroke="#853F23" stroke-width="3"/>
+<text x="1290" y="791" text-anchor="middle" fill="#853F23" font-family="Arial, sans-serif" font-size="27" font-weight="700">Блокировка, адрес проверен</text>
+</g>
+<circle cx="310" cy="109" r="13" fill="#152C42"/>
+<path data-steps="41" d="M310 122L310 207" stroke="#152C42" stroke-width="2.7" fill="none" marker-end="url(#arrow)"/>
+<text x="475" y="173" text-anchor="middle" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="400">/ создать профиль</text>
+<path data-steps="42" d="M565 296L1035 296" stroke="#152C42" stroke-width="2.7" fill="none" marker-end="url(#arrow)"/>
+<text x="800" y="222" text-anchor="middle" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="700">Подтвердить [код верен]</text>
+<text x="800" y="252" text-anchor="middle" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">/ погасить код</text>
+<path data-steps="43" d="M565 788L1035 788" stroke="#152C42" stroke-width="2.7" fill="none" marker-end="url(#arrow)"/>
+<text x="800" y="724" text-anchor="middle" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="700">Подтвердить [код верен]</text>
+<text x="800" y="754" text-anchor="middle" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">/ сохранить запрет входа</text>
+<path data-steps="44" d="M112 377L112 710" stroke="#152C42" stroke-width="2.7" fill="none" marker-end="url(#arrow)"/>
+<text x="253" y="492" text-anchor="middle" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="700">Блокировать</text>
+<text x="253" y="522" text-anchor="middle" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">/ отозвать сеансы</text>
+<path data-steps="46" d="M512 710L512 377" stroke="#152C42" stroke-width="2.7" fill="none" marker-end="url(#arrow)"/>
+<text x="386" y="601" text-anchor="middle" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="700">Разблокировать</text>
+<text x="386" y="631" text-anchor="middle" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">/ снять запрет</text>
+<path data-steps="45" d="M1093 377L1093 710" stroke="#152C42" stroke-width="2.7" fill="none" marker-end="url(#arrow)"/>
+<text x="1230" y="492" text-anchor="middle" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="700">Блокировать</text>
+<text x="1230" y="522" text-anchor="middle" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">/ отозвать сеансы</text>
+<path data-steps="47" d="M1492 710L1492 377" stroke="#152C42" stroke-width="2.7" fill="none" marker-end="url(#arrow)"/>
+<text x="1355" y="601" text-anchor="middle" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="700">Разблокировать</text>
+<text x="1355" y="631" text-anchor="middle" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">/ требовать вход</text>
+<text x="38" y="958" text-anchor="start" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">Блокировку меняет администратор при наличии права и основания. Подтверждение адреса не снимает блокировку.</text>
+<text x="38" y="994" text-anchor="start" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">Восстановление пароля по действительному коду отзывает все сеансы и сохраняет оба признака.</text>
+</svg>

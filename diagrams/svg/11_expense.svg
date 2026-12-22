@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1030" viewBox="0 0 1600 1030" role="img"><title>Расход</title>
+ <defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="22" markerHeight="22" refX="19" refY="11" orient="auto" viewBox="0 0 22 22"><path d="M2 2L19 11L2 20" fill="none" stroke="#152C42" stroke-width="3"/></marker></defs>
+ <rect width="1600" height="1030" fill="white"/><path d="M36 71H1564 M36 916H1564" stroke="#bbc9d3" stroke-width="2"/>
+<text x="38" y="48" text-anchor="start" fill="#152C42" font-family="Arial, sans-serif" font-size="36" font-weight="700">Расход</text>
+<text x="1562" y="45" text-anchor="end" fill="#853F23" font-family="Arial, sans-serif" font-size="23" font-weight="700">11.2   /   Платёж и исправления</text>
+<g id="ST04"><rect x="56" y="250" width="650" height="565" rx="28" fill="#edf5fb" stroke="#254D70" stroke-width="3"/>
+<text x="381" y="295" text-anchor="middle" fill="#254D70" font-family="Arial, sans-serif" font-size="27" font-weight="700">Действующий</text>
+<path d="M56 318h650" stroke="#254D70" stroke-width="1.8"/>
+<text x="81" y="364" text-anchor="start" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="400">Правка суммы [свободен] / обновить вклад</text>
+<text x="81" y="424" text-anchor="start" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="400">Дата или категория [свободен] / перенести вклад</text>
+<text x="81" y="484" text-anchor="start" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="400">Правка литров [свободен] / изменить объём</text>
+<text x="81" y="544" text-anchor="start" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="400">Правка текста [свободен] / сохранить версию</text>
+<text x="81" y="604" text-anchor="start" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="400">Привязка [свободен] / связать один раз</text>
+<text x="81" y="664" text-anchor="start" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="400">Снятие связи / оставить вклад</text>
+<text x="81" y="724" text-anchor="start" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="400">Правка [связан] / согласовать с событием</text>
+</g>
+<g id="ST05"><rect x="1112" y="418" width="438" height="158" rx="28" fill="#fff5ee" stroke="#853F23" stroke-width="3"/>
+<text x="1331" y="506" text-anchor="middle" fill="#853F23" font-family="Arial, sans-serif" font-size="27" font-weight="700">Аннулированный</text>
+</g>
+<circle cx="360" cy="120" r="13" fill="#152C42"/>
+<path data-steps="13" d="M360 133L360 250" stroke="#152C42" stroke-width="2.7" fill="none" marker-end="url(#arrow)"/>
+<text x="591" y="181" text-anchor="middle" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="400">/ записать платёж, позиции</text>
+<text x="591" y="211" text-anchor="middle" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">и первоначальные движения</text>
+<path data-steps="21" d="M706 361L898 361L898 291L1331 291L1331 418" stroke="#152C42" stroke-width="2.7" fill="none" marker-end="url(#arrow)"/>
+<text x="1115" y="209" text-anchor="middle" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="700">Аннулировать [нет связи]</text>
+<text x="1115" y="239" text-anchor="middle" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">/ снять денежный вклад и литры</text>
+<path data-steps="22" d="M706 687L1331 687L1331 576" stroke="#152C42" stroke-width="2.7" fill="none" marker-end="url(#arrow)"/>
+<text x="1020" y="603" text-anchor="middle" fill="#152C42" font-family="Arial, sans-serif" font-size="22" font-weight="700">Аннулировать [есть связь]</text>
+<text x="1020" y="633" text-anchor="middle" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">/ снять вклад и открыть событие</text>
+<text x="38" y="958" text-anchor="start" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">Сумма и состав аннулированной записи доступны в истории. Действующий вклад в рублях и литрах равен нулю.</text>
+<text x="38" y="994" text-anchor="start" fill="#465C70" font-family="Arial, sans-serif" font-size="22" font-weight="400">Регистрация возможна отдельно и при завершении события. Повтор подтверждения не создаёт расход.</text>
+</svg>
