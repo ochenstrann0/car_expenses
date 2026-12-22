@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="990" viewBox="0 0 1600 990"><title>Внедрение и развитие</title><defs><marker id="arrow" markerWidth="16" markerHeight="16" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 1L15 8L0 15Z" fill="#14324B"/></marker><marker id="hollow" markerWidth="22" markerHeight="22" refX="21" refY="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 2L21 11L1 20Z" stroke="#14324B" fill="white" stroke-width="2"/></marker></defs>
+<rect x="0" y="0" width="1600" height="990" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="30" y="53" font-family="Arial, sans-serif" font-size="38" font-weight="700" text-anchor="start" fill="#14324B">Переход от разработки к эксплуатации</text>
+<text x="30" y="100" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="start" fill="#425E72">Сроки заданы в неделях от начала проекта. Переход зависит от проверки результата.</text>
+<rect x="24" y="155" width="284" height="226" rx="18" fill="#FFE5E6" stroke="#984552" stroke-width="2"/>
+<text x="166" y="188" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#7B3442">«Work Package»</text>
+<text x="166" y="232" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#14324B">Собрать MVP</text>
+<text x="166" y="268" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#14324B">Среда, доступ, учёт</text>
+<text x="166" y="303" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#14324B">и планирование</text>
+<text x="166" y="353" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#7B3442">01–08</text>
+<rect x="24" y="469" width="284" height="129" rx="0" fill="#FFE5E6" stroke="#984552" stroke-width="2"/>
+<text x="166" y="502" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#7B3442">«Deliverable»</text>
+<text x="166" y="546" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#14324B">Сборка для стенда</text>
+<text x="166" y="582" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#14324B">Функции F01–F14</text>
+<rect x="24" y="690" width="284" height="129" rx="0" fill="#FFE5E6" stroke="#984552" stroke-width="2"/>
+<text x="166" y="723" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#7B3442">«Plateau»</text>
+<text x="166" y="767" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#14324B">Стенд MVP</text>
+<text x="166" y="803" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#14324B">Тестовые данные</text>
+<path d="M308 265L341 265" stroke="#14324B" stroke-width="3"  marker-end="url(#arrow)"/>
+<path d="M166 381L166 469" stroke="#14324B" stroke-width="3" stroke-dasharray="11 7" marker-end="url(#hollow)"/>
+<path d="M166 598L166 690" stroke="#14324B" stroke-width="3" stroke-dasharray="11 7" marker-end="url(#hollow)"/>
+<rect x="341" y="155" width="284" height="226" rx="18" fill="#FFE5E6" stroke="#984552" stroke-width="2"/>
+<text x="483" y="188" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#7B3442">«Work Package»</text>
+<text x="483" y="232" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#14324B">Подтвердить готовность</text>
+<text x="483" y="268" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#14324B">Интеграция, защита,</text>
+<text x="483" y="303" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#14324B">возврат из копии</text>
+<text x="483" y="353" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#7B3442">09–11</text>
+<rect x="341" y="469" width="284" height="129" rx="0" fill="#FFE5E6" stroke="#984552" stroke-width="2"/>
+<text x="483" y="502" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#7B3442">«Deliverable»</text>
+<text x="483" y="546" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#14324B">Кандидат в пилот</text>
+<text x="483" y="582" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#14324B">Протокол допуска</text>
+<rect x="341" y="690" width="284" height="129" rx="0" fill="#FFE5E6" stroke="#984552" stroke-width="2"/>
+<text x="483" y="723" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#7B3442">«Plateau»</text>
+<text x="483" y="767" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#14324B">Проверенный стенд</text>
+<text x="483" y="803" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#14324B">Пилот разрешён</text>
+<path d="M625 265L658 265" stroke="#14324B" stroke-width="3"  marker-end="url(#arrow)"/>
+<path d="M483 381L483 469" stroke="#14324B" stroke-width="3" stroke-dasharray="11 7" marker-end="url(#hollow)"/>
+<path d="M483 598L483 690" stroke="#14324B" stroke-width="3" stroke-dasharray="11 7" marker-end="url(#hollow)"/>
+<rect x="658" y="155" width="284" height="226" rx="18" fill="#FFE5E6" stroke="#984552" stroke-width="2"/>
+<text x="800" y="188" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#7B3442">«Work Package»</text>
+<text x="800" y="232" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#14324B">Провести пилот</text>
+<text x="800" y="268" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#14324B">Обучение, замеры,</text>
+<text x="800" y="303" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#14324B">разбор замечаний</text>
+<text x="800" y="353" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#7B3442">12–14</text>
+<rect x="658" y="469" width="284" height="129" rx="0" fill="#FFE5E6" stroke="#984552" stroke-width="2"/>
+<text x="800" y="502" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#7B3442">«Deliverable»</text>
+<text x="800" y="546" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#14324B">Пилотная версия</text>
+<text x="800" y="582" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#14324B">Отчёт и замечания</text>
+<rect x="658" y="690" width="284" height="129" rx="0" fill="#FFE5E6" stroke="#984552" stroke-width="2"/>
+<text x="800" y="723" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#7B3442">«Plateau»</text>
+<text x="800" y="767" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#14324B">Ограниченный доступ</text>
+<text x="800" y="803" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#14324B">Пилотная группа</text>
+<path d="M942 265L975 265" stroke="#14324B" stroke-width="3"  marker-end="url(#arrow)"/>
+<path d="M800 381L800 469" stroke="#14324B" stroke-width="3" stroke-dasharray="11 7" marker-end="url(#hollow)"/>
+<path d="M800 598L800 690" stroke="#14324B" stroke-width="3" stroke-dasharray="11 7" marker-end="url(#hollow)"/>
+<rect x="975" y="155" width="284" height="226" rx="18" fill="#FFE5E6" stroke="#984552" stroke-width="2"/>
+<text x="1117" y="188" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#7B3442">«Work Package»</text>
+<text x="1117" y="232" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#14324B">Ввести в работу</text>
+<text x="1117" y="268" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#14324B">Правки, повторная</text>
+<text x="1117" y="303" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#14324B">приёмка и выпуск</text>
+<text x="1117" y="353" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#7B3442">15–17</text>
+<rect x="975" y="469" width="284" height="129" rx="0" fill="#FFE5E6" stroke="#984552" stroke-width="2"/>
+<text x="1117" y="502" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#7B3442">«Deliverable»</text>
+<text x="1117" y="546" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#14324B">Релиз 1.0</text>
+<text x="1117" y="582" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#14324B">Порядок поддержки</text>
+<rect x="975" y="690" width="284" height="129" rx="0" fill="#FFE5E6" stroke="#984552" stroke-width="2"/>
+<text x="1117" y="723" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#7B3442">«Plateau»</text>
+<text x="1117" y="767" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#14324B">Штатная работа</text>
+<text x="1117" y="803" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#14324B">Версия 1.0</text>
+<path d="M1259 265L1292 265" stroke="#14324B" stroke-width="3"  marker-end="url(#arrow)"/>
+<path d="M1117 381L1117 469" stroke="#14324B" stroke-width="3" stroke-dasharray="11 7" marker-end="url(#hollow)"/>
+<path d="M1117 598L1117 690" stroke="#14324B" stroke-width="3" stroke-dasharray="11 7" marker-end="url(#hollow)"/>
+<rect x="1292" y="155" width="284" height="226" rx="18" fill="#FFE5E6" stroke="#984552" stroke-width="2"/>
+<text x="1434" y="188" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#7B3442">«Work Package»</text>
+<text x="1434" y="232" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#14324B">Оценить развитие</text>
+<text x="1434" y="268" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#14324B">Выбор по спросу</text>
+<text x="1434" y="303" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#14324B">из V01–V04</text>
+<text x="1434" y="353" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#7B3442">После 17-й</text>
+<rect x="1292" y="469" width="284" height="129" rx="0" fill="#FFE5E6" stroke="#984552" stroke-width="2"/>
+<text x="1434" y="502" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#7B3442">«Deliverable»</text>
+<text x="1434" y="546" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#14324B">Пакет расширения</text>
+<text x="1434" y="582" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#14324B">После согласования</text>
+<rect x="1292" y="690" width="284" height="129" rx="0" fill="#FFE5E6" stroke="#984552" stroke-width="2"/>
+<text x="1434" y="723" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#7B3442">«Plateau»</text>
+<text x="1434" y="767" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#14324B">Целевая версия</text>
+<text x="1434" y="803" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#14324B">При новом допуске</text>
+<path d="M1434 381L1434 469" stroke="#14324B" stroke-width="3" stroke-dasharray="11 7" marker-end="url(#hollow)"/>
+<path d="M1434 598L1434 690" stroke="#14324B" stroke-width="3" stroke-dasharray="11 7" marker-end="url(#hollow)"/>
+<path d="M32 885L133 885" stroke="#14324B" stroke-width="3"  marker-end="url(#arrow)"/>
+<text x="154" y="893" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#14324B">Triggering — завершение пакета запускает следующий</text>
+<path d="M828 885L929 885" stroke="#14324B" stroke-width="3" stroke-dasharray="11 7" marker-end="url(#hollow)"/>
+<text x="950" y="893" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#14324B">Realization — реализация результата или состояния</text>
+<text x="31" y="950" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="start" fill="#425E72">Последний пакет условный. Решение о запуске принимает владелец продукта после оценки пилота.</text>
+</svg>
